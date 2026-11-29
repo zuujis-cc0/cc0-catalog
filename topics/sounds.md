@@ -1,6 +1,6 @@
 # Sound effects
 
-Effects for games. **327 assets** from OpenGameArt, 81 still arriving.
+Effects for games. **410 assets** from OpenGameArt, 164 still arriving.
 
 [← All topics](../README.md) · Page **1** · [2](sounds-2.md)
 
@@ -18,7 +18,7 @@ Effects for games. **327 assets** from OpenGameArt, 81 still arriving.
 | [opengameart-sound-effect-6](https://github.com/zuujis-cc0/opengameart-sound-effect-6) | 11 |
 | [opengameart-sound-effect-7](https://github.com/zuujis-cc0/opengameart-sound-effect-7) | 1 |
 | [opengameart-sound-effect-8](https://github.com/zuujis-cc0/opengameart-sound-effect-8) | 105 |
-| [opengameart-sound-effect-9](https://github.com/zuujis-cc0/opengameart-sound-effect-9) | 80 |
+| [opengameart-sound-effect-9](https://github.com/zuujis-cc0/opengameart-sound-effect-9) | 163 |
 
 </details>
 

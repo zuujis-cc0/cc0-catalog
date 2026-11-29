@@ -1,6 +1,6 @@
 # Concept art
 
-Sketches and concept pieces. **69 assets** from OpenGameArt, 28 still arriving.
+Sketches and concept pieces. **77 assets** from OpenGameArt, 36 still arriving.
 
 [← All topics](../README.md)
 
@@ -9,7 +9,7 @@ Sketches and concept pieces. **69 assets** from OpenGameArt, 28 still arriving.
 
 | Repository | Assets in this topic |
 | --- | --: |
-| [opengameart-concept-art](https://github.com/zuujis-cc0/opengameart-concept-art) | 69 |
+| [opengameart-concept-art](https://github.com/zuujis-cc0/opengameart-concept-art) | 77 |
 
 </details>
 
@@ -75,37 +75,47 @@ Sketches and concept pieces. **69 assets** from OpenGameArt, 28 still arriving.
 <td align="center" valign="top" width="16%"><sub>3rd try space concept art · <a href="https://opengameart.org/content/3rd-try-space-concept-art">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Axe Badass · <a href="https://opengameart.org/content/axe-badass">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Big Tusked Brut · <a href="https://opengameart.org/content/big-tusked-brut">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Concept Art Studies Bundle 1 · <a href="https://opengameart.org/content/concept-art-studies-bundle-1">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Cowgirl Samurai · <a href="https://opengameart.org/content/cowgirl-samurai">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Creature and its cub sketch · <a href="https://opengameart.org/content/creature-and-its-cub-sketch">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Creature and its cub sketch · <a href="https://opengameart.org/content/creature-and-its-cub-sketch">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Creature Painting Spine · <a href="https://opengameart.org/content/creature-painting-spine">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Creature Silhouettes · <a href="https://opengameart.org/content/creature-silhouettes">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Creature with Blade Arms · <a href="https://opengameart.org/content/creature-with-blade-arms">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Creature with Many Heads · <a href="https://opengameart.org/content/creature-with-many-heads">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Demon Bot · <a href="https://opengameart.org/content/demon-bot">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Flaming Creature Design with Morphing Hand · <a href="https://opengameart.org/content/flaming-creature-design-with-morphing-hand">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Dragon looking at the sun · <a href="https://opengameart.org/content/dragon-looking-at-the-sun">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Elven Archer Concept Art · <a href="https://opengameart.org/content/elven-archer-concept-art">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Flaming Creature Design with Morphing Hand · <a href="https://opengameart.org/content/flaming-creature-design-with-morphing-hand">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Jaws Sketch · <a href="https://opengameart.org/content/jaws-sketch">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>JTTS mask and wing concepts · <a href="https://opengameart.org/content/jtts-mask-and-wing-concepts">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Looking for fellows XD · <a href="https://opengameart.org/content/looking-for-fellows-xd">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="16%"><sub>Mutant Cook · <a href="https://opengameart.org/content/mutant-cook">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Orc That Hunts Humans · <a href="https://opengameart.org/content/orc-that-hunts-humans">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Psychic prisoner girl · <a href="https://opengameart.org/content/psychic-prisoner-girl">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-</tr>
-<tr>
 <td align="center" valign="top" width="16%"><sub>Red Dragon · <a href="https://opengameart.org/content/red-dragon-0">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Red Porcelin · <a href="https://opengameart.org/content/red-porcelin">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Slime Girl · <a href="https://opengameart.org/content/slime-girl">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Stylized Rock Monster · <a href="https://opengameart.org/content/stylized-rock-monster">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Suit Idea · <a href="https://opengameart.org/content/suit-idea">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Summon Thunder · <a href="https://opengameart.org/content/summon-thunder">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Silouhette · <a href="https://opengameart.org/content/silouhette">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Skeleton Hand Sketch · <a href="https://opengameart.org/content/skeleton-hand-sketch">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Slime Girl · <a href="https://opengameart.org/content/slime-girl">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Stable Concept Art · <a href="https://opengameart.org/content/stable-concept-art">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Starlife - 2 · <a href="https://opengameart.org/content/starlife-2">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Stylized Rock Monster · <a href="https://opengameart.org/content/stylized-rock-monster">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Suit Idea · <a href="https://opengameart.org/content/suit-idea">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="16%"><sub>Summon Thunder · <a href="https://opengameart.org/content/summon-thunder">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Textured Red Creature Views · <a href="https://opengameart.org/content/textured-red-creature-views">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Venomous Giant Worm Enemy · <a href="https://opengameart.org/content/venomous-giant-worm-enemy">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>View from a distant planet concept · <a href="https://opengameart.org/content/view-from-a-distant-planet-concept">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Water-Dwelling Race Head · <a href="https://opengameart.org/content/water-dwelling-race-head">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 </table>
 

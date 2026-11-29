@@ -1,11 +1,11 @@
 # 3D game art
 
-Game-ready models and packs. **1,059 assets** from OpenGameArt, 316 still arriving.
+Game-ready models and packs. **1,303 assets** from OpenGameArt, 560 still arriving.
 
-[← All topics](../README.md) · Page **1** · [2](art-3d-2.md) · [3](art-3d-3.md) · [4](art-3d-4.md) · [5](art-3d-5.md)
+[← All topics](../README.md) · Page **1** · [2](art-3d-2.md) · [3](art-3d-3.md) · [4](art-3d-4.md) · [5](art-3d-5.md) · [6](art-3d-6.md)
 
 <details>
-<summary>In 17 repositories</summary>
+<summary>In 19 repositories</summary>
 
 | Repository | Assets in this topic |
 | --- | --: |
@@ -14,7 +14,9 @@ Game-ready models and packs. **1,059 assets** from OpenGameArt, 316 still arrivi
 | [opengameart-3d-art-11](https://github.com/zuujis-cc0/opengameart-3d-art-11) | 64 |
 | [opengameart-3d-art-12](https://github.com/zuujis-cc0/opengameart-3d-art-12) | 102 |
 | [opengameart-3d-art-13](https://github.com/zuujis-cc0/opengameart-3d-art-13) | 91 |
-| [opengameart-3d-art-14](https://github.com/zuujis-cc0/opengameart-3d-art-14) | 3 |
+| [opengameart-3d-art-14](https://github.com/zuujis-cc0/opengameart-3d-art-14) | 99 |
+| [opengameart-3d-art-15](https://github.com/zuujis-cc0/opengameart-3d-art-15) | 116 |
+| [opengameart-3d-art-16](https://github.com/zuujis-cc0/opengameart-3d-art-16) | 32 |
 | [opengameart-3d-art-2](https://github.com/zuujis-cc0/opengameart-3d-art-2) | 27 |
 | [opengameart-3d-art-3](https://github.com/zuujis-cc0/opengameart-3d-art-3) | 63 |
 | [opengameart-3d-art-4](https://github.com/zuujis-cc0/opengameart-3d-art-4) | 79 |
@@ -352,7 +354,7 @@ Game-ready models and packs. **1,059 assets** from OpenGameArt, 316 still arrivi
 </tr>
 </table>
 
-Page **1** · [2](art-3d-2.md) · [3](art-3d-3.md) · [4](art-3d-4.md) · [5](art-3d-5.md)
+Page **1** · [2](art-3d-2.md) · [3](art-3d-3.md) · [4](art-3d-4.md) · [5](art-3d-5.md) · [6](art-3d-6.md)
 
 ---
 

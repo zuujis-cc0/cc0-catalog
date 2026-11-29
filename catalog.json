@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "org": "zuujis-cc0",
  "sections": [
   {
@@ -631,13 +631,22 @@
      "slug": "art-2d",
      "title": "2D art and sprites",
      "about": "Sprites, tiles, interfaces and backgrounds",
-     "assets": 2147,
-     "here": 1167,
+     "assets": 2993,
+     "here": 1553,
      "sources": [
       "OpenGameArt"
      ],
      "repos": [
       "opengameart-2d-art",
+      "opengameart-2d-art-10",
+      "opengameart-2d-art-11",
+      "opengameart-2d-art-12",
+      "opengameart-2d-art-13",
+      "opengameart-2d-art-14",
+      "opengameart-2d-art-15",
+      "opengameart-2d-art-16",
+      "opengameart-2d-art-17",
+      "opengameart-2d-art-18",
       "opengameart-2d-art-2",
       "opengameart-2d-art-3",
       "opengameart-2d-art-4",
@@ -649,13 +658,13 @@
       "opengameart-kenney-2d-art"
      ],
      "page": "topics/art-2d.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art/main/previews/haetae.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-kenney-2d-art/main/previews/fantasy-ui-borders.png"
     },
     {
      "slug": "art-3d",
      "title": "3D game art",
      "about": "Game-ready models and packs",
-     "assets": 1059,
+     "assets": 1303,
      "here": 743,
      "sources": [
       "OpenGameArt"
@@ -667,6 +676,8 @@
       "opengameart-3d-art-12",
       "opengameart-3d-art-13",
       "opengameart-3d-art-14",
+      "opengameart-3d-art-15",
+      "opengameart-3d-art-16",
       "opengameart-3d-art-2",
       "opengameart-3d-art-3",
       "opengameart-3d-art-4",
@@ -686,7 +697,7 @@
      "slug": "game-textures",
      "title": "Game textures",
      "about": "Textures made for games",
-     "assets": 280,
+     "assets": 329,
      "here": 152,
      "sources": [
       "OpenGameArt"
@@ -709,8 +720,8 @@
      "slug": "music",
      "title": "Music",
      "about": "Songs and loops",
-     "assets": 2250,
-     "here": 1001,
+     "assets": 2567,
+     "here": 1348,
      "sources": [
       "OpenGameArt"
      ],
@@ -767,19 +778,24 @@
       "opengameart-music-54",
       "opengameart-music-55",
       "opengameart-music-56",
+      "opengameart-music-57",
+      "opengameart-music-58",
+      "opengameart-music-59",
       "opengameart-music-6",
+      "opengameart-music-60",
+      "opengameart-music-61",
       "opengameart-music-7",
       "opengameart-music-8",
       "opengameart-music-9"
      ],
      "page": "topics/music.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-16/main/previews/epic-version-toccata-and-fugue.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-15/main/previews/descent-lucid-trigger-vitalezzz-vs-liqmmry.png"
     },
     {
      "slug": "sounds",
      "title": "Sound effects",
      "about": "Effects for games",
-     "assets": 327,
+     "assets": 410,
      "here": 246,
      "sources": [
       "OpenGameArt"
@@ -803,7 +819,7 @@
      "slug": "concept",
      "title": "Concept art",
      "about": "Sketches and concept pieces",
-     "assets": 69,
+     "assets": 77,
      "here": 41,
      "sources": [
       "OpenGameArt"
@@ -818,7 +834,7 @@
      "slug": "game-other",
      "title": "Other game assets",
      "about": "Documents, fonts and everything else",
-     "assets": 23,
+     "assets": 26,
      "here": 16,
      "sources": [
       "OpenGameArt"
@@ -833,6 +849,6 @@
    ]
   }
  ],
- "assets": 11483,
- "here": 8689
+ "assets": 13033,
+ "here": 9422
 }
