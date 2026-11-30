@@ -1,8 +1,8 @@
 # CC0 catalogue
 
-**Every asset mirrored in [zuujis-cc0](https://github.com/zuujis-cc0), grouped by what it is.** 13,033 assets from Poly Haven, ambientCG, OpenGameArt, all public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/): use them in any game, free or paid, no credit needed.
+**Every asset mirrored in [zuujis-cc0](https://github.com/zuujis-cc0), grouped by what it is.** 14,582 assets from Poly Haven, ambientCG, OpenGameArt, all public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/): use them in any game, free or paid, no credit needed.
 
-Each topic page shows every asset with a picture; click one to open its folder, where every file can be opened and saved on its own. The mirror repositories fill themselves, so a few assets may still be arriving. Updated every day from [cc0-mirror](https://github.com/zuujis-cc0/cc0-mirror) (last: 2026-11-29).
+Each topic page shows every asset with a picture; click one to open its folder, where every file can be opened and saved on its own. The mirror repositories fill themselves, so a few assets may still be arriving. Updated every day from [cc0-mirror](https://github.com/zuujis-cc0/cc0-mirror) (last: 2026-11-30).
 
 ## 🧱 Textures and materials
 
@@ -70,15 +70,15 @@ Each topic page shows every asset with a picture; click one to open its folder, 
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="topics/art-2d.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-kenney-2d-art/main/previews/fantasy-ui-borders.png" width="140" alt=""></a><br><b><a href="topics/art-2d.md">2D art and sprites</a></b><br><sub>2,993 assets · OpenGameArt</sub></td>
-<td align="center" valign="top" width="25%"><a href="topics/art-3d.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-3d-art-4/main/previews/flathead-screwdriver.png" width="140" alt=""></a><br><b><a href="topics/art-3d.md">3D game art</a></b><br><sub>1,303 assets · OpenGameArt</sub></td>
-<td align="center" valign="top" width="25%"><a href="topics/game-textures.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-texture-2/main/previews/handpainted-stocking-stitch-texture-2k.png" width="140" alt=""></a><br><b><a href="topics/game-textures.md">Game textures</a></b><br><sub>329 assets · OpenGameArt</sub></td>
-<td align="center" valign="top" width="25%"><a href="topics/music.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-15/main/previews/descent-lucid-trigger-vitalezzz-vs-liqmmry.png" width="140" alt=""></a><br><b><a href="topics/music.md">Music</a></b><br><sub>2,567 assets · OpenGameArt</sub></td>
+<td align="center" valign="top" width="25%"><a href="topics/art-2d.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-14/main/previews/explosion-vectors.jpg" width="140" alt=""></a><br><b><a href="topics/art-2d.md">2D art and sprites</a></b><br><sub>3,808 assets · OpenGameArt</sub></td>
+<td align="center" valign="top" width="25%"><a href="topics/art-3d.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-3d-art-9/main/previews/fridge-0.png" width="140" alt=""></a><br><b><a href="topics/art-3d.md">3D game art</a></b><br><sub>1,517 assets · OpenGameArt</sub></td>
+<td align="center" valign="top" width="25%"><a href="topics/game-textures.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-texture-2/main/previews/handpainted-stocking-stitch-texture-2k.png" width="140" alt=""></a><br><b><a href="topics/game-textures.md">Game textures</a></b><br><sub>397 assets · OpenGameArt</sub></td>
+<td align="center" valign="top" width="25%"><a href="topics/music.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-3/main/previews/devoted-guard.png" width="140" alt=""></a><br><b><a href="topics/music.md">Music</a></b><br><sub>2,937 assets · OpenGameArt</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="topics/sounds.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-sound-effect-8/main/previews/fleshy-bone-breaksnap-sfx.png" width="140" alt=""></a><br><b><a href="topics/sounds.md">Sound effects</a></b><br><sub>410 assets · OpenGameArt</sub></td>
-<td align="center" valign="top" width="25%"><a href="topics/concept.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-concept-art/main/previews/demonz.jpg" width="140" alt=""></a><br><b><a href="topics/concept.md">Concept art</a></b><br><sub>77 assets · OpenGameArt</sub></td>
-<td align="center" valign="top" width="25%"><a href="topics/game-other.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-document/main/previews/jester-scrawl-font.png" width="140" alt=""></a><br><b><a href="topics/game-other.md">Other game assets</a></b><br><sub>26 assets · OpenGameArt</sub></td>
+<td align="center" valign="top" width="25%"><a href="topics/sounds.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-sound-effect-8/main/previews/fleshy-bone-breaksnap-sfx.png" width="140" alt=""></a><br><b><a href="topics/sounds.md">Sound effects</a></b><br><sub>467 assets · OpenGameArt</sub></td>
+<td align="center" valign="top" width="25%"><a href="topics/concept.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-concept-art/main/previews/drill-game-ui-concept.png" width="140" alt=""></a><br><b><a href="topics/concept.md">Concept art</a></b><br><sub>100 assets · OpenGameArt</sub></td>
+<td align="center" valign="top" width="25%"><a href="topics/game-other.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-document/main/previews/ggbotnet-fonts-cc0-all-in-1.png" width="140" alt=""></a><br><b><a href="topics/game-other.md">Other game assets</a></b><br><sub>28 assets · OpenGameArt</sub></td>
 </tr>
 </table>
 
@@ -88,7 +88,7 @@ Each topic page shows every asset with a picture; click one to open its folder, 
 | --- | --: | --: | --: |
 | [Poly Haven](https://github.com/orgs/zuujis-cc0/repositories?q=polyhaven-) | 2,394 | 64 | 64 |
 | [ambientCG](https://github.com/orgs/zuujis-cc0/repositories?q=ambientcg-) | 2,934 | 108 | 107 |
-| [OpenGameArt](https://github.com/orgs/zuujis-cc0/repositories?q=opengameart-) | 7,705 | 121 | 70 |
+| [OpenGameArt](https://github.com/orgs/zuujis-cc0/repositories?q=opengameart-) | 9,254 | 137 | 85 |
 
 ---
 

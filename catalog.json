@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "org": "zuujis-cc0",
  "sections": [
   {
@@ -631,8 +631,8 @@
      "slug": "art-2d",
      "title": "2D art and sprites",
      "about": "Sprites, tiles, interfaces and backgrounds",
-     "assets": 2993,
-     "here": 1553,
+     "assets": 3808,
+     "here": 2287,
      "sources": [
       "OpenGameArt"
      ],
@@ -647,7 +647,10 @@
       "opengameart-2d-art-16",
       "opengameart-2d-art-17",
       "opengameart-2d-art-18",
+      "opengameart-2d-art-19",
       "opengameart-2d-art-2",
+      "opengameart-2d-art-20",
+      "opengameart-2d-art-21",
       "opengameart-2d-art-3",
       "opengameart-2d-art-4",
       "opengameart-2d-art-5",
@@ -658,14 +661,14 @@
       "opengameart-kenney-2d-art"
      ],
      "page": "topics/art-2d.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-kenney-2d-art/main/previews/fantasy-ui-borders.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-14/main/previews/explosion-vectors.jpg"
     },
     {
      "slug": "art-3d",
      "title": "3D game art",
      "about": "Game-ready models and packs",
-     "assets": 1303,
-     "here": 743,
+     "assets": 1517,
+     "here": 960,
      "sources": [
       "OpenGameArt"
      ],
@@ -678,6 +681,8 @@
       "opengameart-3d-art-14",
       "opengameart-3d-art-15",
       "opengameart-3d-art-16",
+      "opengameart-3d-art-17",
+      "opengameart-3d-art-18",
       "opengameart-3d-art-2",
       "opengameart-3d-art-3",
       "opengameart-3d-art-4",
@@ -691,13 +696,13 @@
       "opengameart-quaternius-3d-art-2"
      ],
      "page": "topics/art-3d.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-3d-art-4/main/previews/flathead-screwdriver.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-3d-art-9/main/previews/fridge-0.png"
     },
     {
      "slug": "game-textures",
      "title": "Game textures",
      "about": "Textures made for games",
-     "assets": 329,
+     "assets": 397,
      "here": 152,
      "sources": [
       "OpenGameArt"
@@ -705,13 +710,16 @@
      "repos": [
       "opengameart-kenney-texture",
       "opengameart-texture",
+      "opengameart-texture-10",
+      "opengameart-texture-11",
       "opengameart-texture-2",
       "opengameart-texture-3",
       "opengameart-texture-4",
       "opengameart-texture-5",
       "opengameart-texture-6",
       "opengameart-texture-7",
-      "opengameart-texture-8"
+      "opengameart-texture-8",
+      "opengameart-texture-9"
      ],
      "page": "topics/game-textures.md",
      "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-texture-2/main/previews/handpainted-stocking-stitch-texture-2k.png"
@@ -720,8 +728,8 @@
      "slug": "music",
      "title": "Music",
      "about": "Songs and loops",
-     "assets": 2567,
-     "here": 1348,
+     "assets": 2937,
+     "here": 1571,
      "sources": [
       "OpenGameArt"
      ],
@@ -784,18 +792,24 @@
       "opengameart-music-6",
       "opengameart-music-60",
       "opengameart-music-61",
+      "opengameart-music-62",
+      "opengameart-music-63",
+      "opengameart-music-64",
+      "opengameart-music-65",
+      "opengameart-music-66",
+      "opengameart-music-67",
       "opengameart-music-7",
       "opengameart-music-8",
       "opengameart-music-9"
      ],
      "page": "topics/music.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-15/main/previews/descent-lucid-trigger-vitalezzz-vs-liqmmry.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-3/main/previews/devoted-guard.png"
     },
     {
      "slug": "sounds",
      "title": "Sound effects",
      "about": "Effects for games",
-     "assets": 410,
+     "assets": 467,
      "here": 246,
      "sources": [
       "OpenGameArt"
@@ -803,6 +817,7 @@
      "repos": [
       "opengameart-kenney-sound-effect",
       "opengameart-sound-effect",
+      "opengameart-sound-effect-10",
       "opengameart-sound-effect-2",
       "opengameart-sound-effect-3",
       "opengameart-sound-effect-4",
@@ -819,23 +834,24 @@
      "slug": "concept",
      "title": "Concept art",
      "about": "Sketches and concept pieces",
-     "assets": 77,
-     "here": 41,
+     "assets": 100,
+     "here": 96,
      "sources": [
       "OpenGameArt"
      ],
      "repos": [
-      "opengameart-concept-art"
+      "opengameart-concept-art",
+      "opengameart-concept-art-2"
      ],
      "page": "topics/concept.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-concept-art/main/previews/demonz.jpg"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-concept-art/main/previews/drill-game-ui-concept.png"
     },
     {
      "slug": "game-other",
      "title": "Other game assets",
      "about": "Documents, fonts and everything else",
-     "assets": 26,
-     "here": 16,
+     "assets": 28,
+     "here": 28,
      "sources": [
       "OpenGameArt"
      ],
@@ -844,11 +860,11 @@
       "opengameart-kenney-document"
      ],
      "page": "topics/game-other.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-document/main/previews/jester-scrawl-font.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-document/main/previews/ggbotnet-fonts-cc0-all-in-1.png"
     }
    ]
   }
  ],
- "assets": 13033,
- "here": 9422
+ "assets": 14582,
+ "here": 10663
 }
