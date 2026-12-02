@@ -1,11 +1,11 @@
 # 3D game art
 
-Game-ready models and packs. **1,517 assets** from OpenGameArt, 557 still arriving.
+Game-ready models and packs. **1,726 assets** from OpenGameArt, 766 still arriving.
 
-[← All topics](../README.md) · Page **1** · [2](art-3d-2.md) · [3](art-3d-3.md) · [4](art-3d-4.md) · [5](art-3d-5.md) · [6](art-3d-6.md) · [7](art-3d-7.md)
+[← All topics](../README.md) · Page **1** · [2](art-3d-2.md) · [3](art-3d-3.md) · [4](art-3d-4.md) · [5](art-3d-5.md) · [6](art-3d-6.md) · [7](art-3d-7.md) · [8](art-3d-8.md)
 
 <details>
-<summary>In 21 repositories</summary>
+<summary>In 24 repositories</summary>
 
 | Repository | Assets in this topic |
 | --- | --: |
@@ -18,8 +18,11 @@ Game-ready models and packs. **1,517 assets** from OpenGameArt, 557 still arrivi
 | [opengameart-3d-art-15](https://github.com/zuujis-cc0/opengameart-3d-art-15) | 116 |
 | [opengameart-3d-art-16](https://github.com/zuujis-cc0/opengameart-3d-art-16) | 63 |
 | [opengameart-3d-art-17](https://github.com/zuujis-cc0/opengameart-3d-art-17) | 131 |
-| [opengameart-3d-art-18](https://github.com/zuujis-cc0/opengameart-3d-art-18) | 52 |
+| [opengameart-3d-art-18](https://github.com/zuujis-cc0/opengameart-3d-art-18) | 89 |
+| [opengameart-3d-art-19](https://github.com/zuujis-cc0/opengameart-3d-art-19) | 33 |
 | [opengameart-3d-art-2](https://github.com/zuujis-cc0/opengameart-3d-art-2) | 27 |
+| [opengameart-3d-art-20](https://github.com/zuujis-cc0/opengameart-3d-art-20) | 77 |
+| [opengameart-3d-art-21](https://github.com/zuujis-cc0/opengameart-3d-art-21) | 62 |
 | [opengameart-3d-art-3](https://github.com/zuujis-cc0/opengameart-3d-art-3) | 63 |
 | [opengameart-3d-art-4](https://github.com/zuujis-cc0/opengameart-3d-art-4) | 79 |
 | [opengameart-3d-art-5](https://github.com/zuujis-cc0/opengameart-3d-art-5) | 74 |
@@ -356,7 +359,7 @@ Game-ready models and packs. **1,517 assets** from OpenGameArt, 557 still arrivi
 </tr>
 </table>
 
-Page **1** · [2](art-3d-2.md) · [3](art-3d-3.md) · [4](art-3d-4.md) · [5](art-3d-5.md) · [6](art-3d-6.md) · [7](art-3d-7.md)
+Page **1** · [2](art-3d-2.md) · [3](art-3d-3.md) · [4](art-3d-4.md) · [5](art-3d-5.md) · [6](art-3d-6.md) · [7](art-3d-7.md) · [8](art-3d-8.md)
 
 ---
 

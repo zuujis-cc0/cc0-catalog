@@ -1,8 +1,8 @@
 # 3D game art
 
-Game-ready models and packs. **1,517 assets** from OpenGameArt, 557 still arriving.
+Game-ready models and packs. **1,726 assets** from OpenGameArt, 766 still arriving.
 
-[← All topics](../README.md) · Page [1](art-3d.md) · [2](art-3d-2.md) · **3** · [4](art-3d-4.md) · [5](art-3d-5.md) · [6](art-3d-6.md) · [7](art-3d-7.md)
+[← All topics](../README.md) · Page [1](art-3d.md) · [2](art-3d-2.md) · **3** · [4](art-3d-4.md) · [5](art-3d-5.md) · [6](art-3d-6.md) · [7](art-3d-7.md) · [8](art-3d-8.md)
 
 <table>
 <tr>
@@ -327,7 +327,7 @@ Game-ready models and packs. **1,517 assets** from OpenGameArt, 557 still arrivi
 </tr>
 </table>
 
-Page [1](art-3d.md) · [2](art-3d-2.md) · **3** · [4](art-3d-4.md) · [5](art-3d-5.md) · [6](art-3d-6.md) · [7](art-3d-7.md)
+Page [1](art-3d.md) · [2](art-3d-2.md) · **3** · [4](art-3d-4.md) · [5](art-3d-5.md) · [6](art-3d-6.md) · [7](art-3d-7.md) · [8](art-3d-8.md)
 
 ---
 
