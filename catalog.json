@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "org": "zuujis-cc0",
  "sections": [
   {
@@ -631,8 +631,8 @@
      "slug": "art-2d",
      "title": "2D art and sprites",
      "about": "Sprites, tiles, interfaces and backgrounds",
-     "assets": 4522,
-     "here": 3050,
+     "assets": 5404,
+     "here": 3569,
      "sources": [
       "OpenGameArt"
      ],
@@ -652,6 +652,9 @@
       "opengameart-2d-art-20",
       "opengameart-2d-art-21",
       "opengameart-2d-art-22",
+      "opengameart-2d-art-23",
+      "opengameart-2d-art-24",
+      "opengameart-2d-art-25",
       "opengameart-2d-art-3",
       "opengameart-2d-art-4",
       "opengameart-2d-art-5",
@@ -662,14 +665,14 @@
       "opengameart-kenney-2d-art"
      ],
      "page": "topics/art-2d.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-19/main/previews/free-reusable-vector-housing-asset.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-19/main/previews/fantasy-coin-set.png"
     },
     {
      "slug": "art-3d",
      "title": "3D game art",
      "about": "Game-ready models and packs",
-     "assets": 1726,
-     "here": 960,
+     "assets": 1983,
+     "here": 1116,
      "sources": [
       "OpenGameArt"
      ],
@@ -688,6 +691,8 @@
       "opengameart-3d-art-2",
       "opengameart-3d-art-20",
       "opengameart-3d-art-21",
+      "opengameart-3d-art-22",
+      "opengameart-3d-art-23",
       "opengameart-3d-art-3",
       "opengameart-3d-art-4",
       "opengameart-3d-art-5",
@@ -700,14 +705,14 @@
       "opengameart-quaternius-3d-art-2"
      ],
      "page": "topics/art-3d.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-3d-art-9/main/previews/fridge-0.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-3d-art/main/previews/electric-guitar.png"
     },
     {
      "slug": "game-textures",
      "title": "Game textures",
      "about": "Textures made for games",
-     "assets": 461,
-     "here": 171,
+     "assets": 497,
+     "here": 239,
      "sources": [
       "OpenGameArt"
      ],
@@ -719,6 +724,8 @@
       "opengameart-texture-12",
       "opengameart-texture-13",
       "opengameart-texture-14",
+      "opengameart-texture-15",
+      "opengameart-texture-16",
       "opengameart-texture-2",
       "opengameart-texture-3",
       "opengameart-texture-4",
@@ -729,14 +736,14 @@
       "opengameart-texture-9"
      ],
      "page": "topics/game-textures.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-texture-2/main/previews/glowing-square-grid-effect.gif"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-texture-8/main/previews/grass-for-2d-games.jpg"
     },
     {
      "slug": "music",
      "title": "Music",
      "about": "Songs and loops",
-     "assets": 3361,
-     "here": 1868,
+     "assets": 3687,
+     "here": 2190,
      "sources": [
       "OpenGameArt"
      ],
@@ -811,17 +818,22 @@
       "opengameart-music-70",
       "opengameart-music-71",
       "opengameart-music-72",
+      "opengameart-music-73",
+      "opengameart-music-74",
+      "opengameart-music-75",
+      "opengameart-music-76",
+      "opengameart-music-77",
       "opengameart-music-8",
       "opengameart-music-9"
      ],
      "page": "topics/music.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-4/main/previews/fantasy-good-night.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-4/main/previews/fantasy-song-pack-volume-1.png"
     },
     {
      "slug": "sounds",
      "title": "Sound effects",
      "about": "Effects for games",
-     "assets": 547,
+     "assets": 579,
      "here": 412,
      "sources": [
       "OpenGameArt"
@@ -846,8 +858,8 @@
      "slug": "concept",
      "title": "Concept art",
      "about": "Sketches and concept pieces",
-     "assets": 151,
-     "here": 96,
+     "assets": 166,
+     "here": 112,
      "sources": [
       "OpenGameArt"
      ],
@@ -858,13 +870,13 @@
       "opengameart-concept-art-4"
      ],
      "page": "topics/concept.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-concept-art/main/previews/drill-game-ui-concept.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-concept-art/main/previews/creature-with-blade-arms.png"
     },
     {
      "slug": "game-other",
      "title": "Other game assets",
      "about": "Documents, fonts and everything else",
-     "assets": 34,
+     "assets": 36,
      "here": 28,
      "sources": [
       "OpenGameArt"
@@ -879,6 +891,6 @@
    ]
   }
  ],
- "assets": 16131,
- "here": 11909
+ "assets": 17681,
+ "here": 12990
 }

@@ -1,6 +1,6 @@
 # Sound effects
 
-Effects for games. **547 assets** from OpenGameArt, 135 still arriving.
+Effects for games. **579 assets** from OpenGameArt, 167 still arriving.
 
 [← All topics](../README.md) · Page [1](sounds.md) · **2** · [3](sounds-3.md)
 
@@ -247,83 +247,83 @@ Effects for games. **547 assets** from OpenGameArt, 135 still arriving.
 </tr>
 <tr>
 <td align="center" valign="top" width="16%"><sub>50 CC0 Sci-Fi SFX · <a href="https://opengameart.org/content/50-cc0-sci-fi-sfx">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>50 Free SciFi SoundFX - 192kHz, 64-bit 24,576kbps WAV · <a href="https://opengameart.org/content/50-free-scifi-soundfx-192khz-64-bit-24576kbps-wav">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>58 Random Sound Effects · <a href="https://opengameart.org/content/58-random-sound-effects">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>60 CC0 Sci-Fi SFX · <a href="https://opengameart.org/content/60-cc0-sci-fi-sfx">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>7 Assorted Sound Effects (Menu, Level Up) · <a href="https://opengameart.org/content/7-assorted-sound-effects-menu-level-up">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>75 CC0 breaking / falling / hit sfx · <a href="https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>8-Bit Sound Effect Pack · <a href="https://opengameart.org/content/8-bit-sound-effect-pack">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>8-Bit Sound Effects · <a href="https://opengameart.org/content/8-bit-sound-effects-0">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>8-Bit Sound Effect Pack · <a href="https://opengameart.org/content/8-bit-sound-effect-pack">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>8-Bit Sound Effect Pack (Vol. 001) · <a href="https://opengameart.org/content/8-bit-sound-effect-pack-vol-001">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>8-Bit Sound Effects · <a href="https://opengameart.org/content/8-bit-sound-effects-0">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>8-bit sound FX · <a href="https://opengameart.org/content/8-bit-sound-fx">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>8-bit/Lo-Fi Snare Drum Sound · <a href="https://opengameart.org/content/8-bitlo-fi-snare-drum-sound">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>80 CC0 creature SFX · <a href="https://opengameart.org/content/80-cc0-creature-sfx">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="16%"><sub>80 CC0 creture SFX #2 · <a href="https://opengameart.org/content/80-cc0-creture-sfx-2">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>80 CC0 RPG SFX · <a href="https://opengameart.org/content/80-cc0-rpg-sfx">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>87 Clickety Clips · <a href="https://opengameart.org/content/87-clickety-clips">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-</tr>
-<tr>
+<td align="center" valign="top" width="16%"><sub>8bit SFX · <a href="https://opengameart.org/content/8bit-sfx">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>8bit sound effects and stuff · <a href="https://opengameart.org/content/8bit-sound-effects-and-stuff">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>95 SFX Pack - Beats Warrior Nian · <a href="https://opengameart.org/content/95-sfx-pack-beats-warrior-nian">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="16%"><sub>A Kinda Cool Sound Effect · <a href="https://opengameart.org/content/a-kinda-cool-sound-effect">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Accept/ Decline UI Menu · <a href="https://opengameart.org/content/accept-decline-ui-menu">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Alert/menu effect · <a href="https://opengameart.org/content/alertmenu-effect">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Ambient Alien Light sfx · <a href="https://opengameart.org/content/ambient-alien-light-sfx">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Ambient Bird Sounds · <a href="https://opengameart.org/content/ambient-bird-sounds">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Applause in a large hall or church · <a href="https://opengameart.org/content/applause-in-a-large-hall-or-church">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="16%"><sub>Attack of The Enormous Mutant Badgers - Sound Effects · <a href="https://opengameart.org/content/attack-of-the-enormous-mutant-badgers-sound-effects">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Baby Sound Effect · <a href="https://opengameart.org/content/baby-sound-effect">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>bad sound, crap, · <a href="https://opengameart.org/content/bad-sound-crap">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Baoding Balls · <a href="https://opengameart.org/content/baoding-balls">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Basic Click SFX 1 · <a href="https://opengameart.org/content/basic-click-sfx-1">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Beansjam Jahrmarkt Ansage Budikopf · <a href="https://opengameart.org/content/beansjam-jahrmarkt-ansage-budikopf">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="16%"><sub>Beansjam Jahrmarkt Ansage Riesenmeerschweineishorn · <a href="https://opengameart.org/content/beansjam-jahrmarkt-ansage-riesenmeerschweineishorn">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>beansjam mobile soundpack by m1chiboi · <a href="https://opengameart.org/content/beansjam-mobile-soundpack-by-m1chiboi">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Bell Arpeggio 24 · <a href="https://opengameart.org/content/bell-arpeggio-24">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Big scary troll sounds · <a href="https://opengameart.org/content/big-scary-troll-sounds">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Book Flip Sounds · <a href="https://opengameart.org/content/book-flip-sounds">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Botton Sound pack · <a href="https://opengameart.org/content/botton-sound-pack">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="16%"><sub>Big scary troll sounds · <a href="https://opengameart.org/content/big-scary-troll-sounds">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Botton Sound pack · <a href="https://opengameart.org/content/botton-sound-pack">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Breathing Tired · <a href="https://opengameart.org/content/breathing-tired">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Buzzsaw Sound Effect · <a href="https://opengameart.org/content/buzzsaw-sound-effect">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Camera · <a href="https://opengameart.org/content/camera">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Car acceleration · <a href="https://opengameart.org/content/car-acceleration">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Car Blinker SFX · <a href="https://opengameart.org/content/car-blinker-sfx">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Car engine start 01 · <a href="https://opengameart.org/content/car-engine-start-01">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="16%"><sub>Car engine start 01 · <a href="https://opengameart.org/content/car-engine-start-01">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Car engine Start Up 02 · <a href="https://opengameart.org/content/car-engine-start-up-02">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Car_door_SFX · <a href="https://opengameart.org/content/cardoorsfx">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Catching fire · <a href="https://opengameart.org/content/catching-fire">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Countdown voiceover robotic · <a href="https://opengameart.org/content/countdown-voiceover-robotic">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Creepy Incoherent Chanting · <a href="https://opengameart.org/content/creepy-incoherent-chanting">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Crow caw · <a href="https://opengameart.org/content/crow-caw">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="16%"><sub>Crow caw · <a href="https://opengameart.org/content/crow-caw">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Dark Smooth Loop · <a href="https://opengameart.org/content/dark-smooth-loop">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Death sounds · <a href="https://opengameart.org/content/death-sounds-0">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Dialog vocal samples · <a href="https://opengameart.org/content/dialog-vocal-samples">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Door Lock Sounds · <a href="https://opengameart.org/content/door-lock-sounds">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Door Open SFX · <a href="https://opengameart.org/content/door-open-sfx">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Drag Racing SFX · <a href="https://opengameart.org/content/drag-racing-sfx">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Dragon-like Narration 1.0 · <a href="https://opengameart.org/content/dragon-like-narration-10">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Dragon-like Narration 1.0 · <a href="https://opengameart.org/content/dragon-like-narration-10">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Dragon-like Narration 2.0 · <a href="https://opengameart.org/content/dragon-like-narration-20">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Dynamite sound effect · <a href="https://opengameart.org/content/dynamite-sound-effect">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Egg Hunter (sounds) · <a href="https://opengameart.org/content/egg-hunter-sounds">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Engine/Mechanic working sound · <a href="https://opengameart.org/content/enginemechanic-working-sound">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Evil Cyber Laugh · <a href="https://opengameart.org/content/evil-cyber-laugh">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Evil Laugh · <a href="https://opengameart.org/content/evil-laugh">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Fast Hammer SFX · <a href="https://opengameart.org/content/fast-hammer-sfx">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-</tr>
-<tr>
-<td align="center" valign="top" width="16%"><sub>Female RPG Voice Starter Pack · <a href="https://opengameart.org/content/female-rpg-voice-starter-pack">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Fisheefects · <a href="https://opengameart.org/content/fisheefects">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Game Over - Bad chest SFX · <a href="https://opengameart.org/content/game-over-bad-chest-sfx">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Game Over Sound(Old School) · <a href="https://opengameart.org/content/game-over-soundold-school">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Ghostmonster sounds · <a href="https://opengameart.org/content/ghostmonster-sounds">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Guitar Tune · <a href="https://opengameart.org/content/guitar-tune">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-</tr>
-<tr>
-<td align="center" valign="top" width="16%"><sub>Haydenwoffle SFX dump · <a href="https://opengameart.org/content/haydenwoffle-sfx-dump">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Horse Trotting · <a href="https://opengameart.org/content/horse-trotting">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Hungry ghoul · <a href="https://opengameart.org/content/hungry-ghoul">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>ingame samples Audio · <a href="https://opengameart.org/content/ingame-samples-audio">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Jahrmarkt Athmo · <a href="https://opengameart.org/content/jahrmarkt-athmo">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Jay The Doggo - Sound Effects · <a href="https://opengameart.org/content/jay-the-doggo-sound-effects">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 </table>
 
