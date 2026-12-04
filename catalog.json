@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "org": "zuujis-cc0",
  "sections": [
   {
@@ -51,8 +51,8 @@
      "slug": "brick",
      "title": "Brick and block",
      "about": "Brick walls, blocks and painted brick",
-     "assets": 302,
-     "here": 302,
+     "assets": 303,
+     "here": 303,
      "sources": [
       "Poly Haven",
       "ambientCG"
@@ -72,7 +72,7 @@
       "polyhaven-textures-brick-and-block-4"
      ],
      "page": "topics/brick.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/ambientcg-materials-bricks-4/main/previews/Bricks073C.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/ambientcg-materials-bricks-4/main/previews/Bricks074.png"
     },
     {
      "slug": "stone",
@@ -631,8 +631,8 @@
      "slug": "art-2d",
      "title": "2D art and sprites",
      "about": "Sprites, tiles, interfaces and backgrounds",
-     "assets": 5404,
-     "here": 3569,
+     "assets": 6316,
+     "here": 3865,
      "sources": [
       "OpenGameArt"
      ],
@@ -655,6 +655,8 @@
       "opengameart-2d-art-23",
       "opengameart-2d-art-24",
       "opengameart-2d-art-25",
+      "opengameart-2d-art-26",
+      "opengameart-2d-art-27",
       "opengameart-2d-art-3",
       "opengameart-2d-art-4",
       "opengameart-2d-art-5",
@@ -665,14 +667,14 @@
       "opengameart-kenney-2d-art"
      ],
      "page": "topics/art-2d.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-19/main/previews/fantasy-coin-set.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-23/main/previews/fiery-explosion.png"
     },
     {
      "slug": "art-3d",
      "title": "3D game art",
      "about": "Game-ready models and packs",
-     "assets": 1983,
-     "here": 1116,
+     "assets": 2203,
+     "here": 1149,
      "sources": [
       "OpenGameArt"
      ],
@@ -693,6 +695,7 @@
       "opengameart-3d-art-21",
       "opengameart-3d-art-22",
       "opengameart-3d-art-23",
+      "opengameart-3d-art-24",
       "opengameart-3d-art-3",
       "opengameart-3d-art-4",
       "opengameart-3d-art-5",
@@ -705,14 +708,14 @@
       "opengameart-quaternius-3d-art-2"
      ],
      "page": "topics/art-3d.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-3d-art/main/previews/electric-guitar.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-3d-art-19/main/previews/electric-guitar-blender.jpg"
     },
     {
      "slug": "game-textures",
      "title": "Game textures",
      "about": "Textures made for games",
-     "assets": 497,
-     "here": 239,
+     "assets": 563,
+     "here": 281,
      "sources": [
       "OpenGameArt"
      ],
@@ -726,6 +729,9 @@
       "opengameart-texture-14",
       "opengameart-texture-15",
       "opengameart-texture-16",
+      "opengameart-texture-17",
+      "opengameart-texture-18",
+      "opengameart-texture-19",
       "opengameart-texture-2",
       "opengameart-texture-3",
       "opengameart-texture-4",
@@ -736,14 +742,14 @@
       "opengameart-texture-9"
      ],
      "page": "topics/game-textures.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-texture-8/main/previews/grass-for-2d-games.jpg"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-texture-5/main/previews/free-textures-pack-69.jpg"
     },
     {
      "slug": "music",
      "title": "Music",
      "about": "Songs and loops",
-     "assets": 3687,
-     "here": 2190,
+     "assets": 3978,
+     "here": 2369,
      "sources": [
       "OpenGameArt"
      ],
@@ -823,17 +829,19 @@
       "opengameart-music-75",
       "opengameart-music-76",
       "opengameart-music-77",
+      "opengameart-music-78",
+      "opengameart-music-79",
       "opengameart-music-8",
       "opengameart-music-9"
      ],
      "page": "topics/music.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-4/main/previews/fantasy-song-pack-volume-1.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-69/main/previews/fishspit.png"
     },
     {
      "slug": "sounds",
      "title": "Sound effects",
      "about": "Effects for games",
-     "assets": 579,
+     "assets": 624,
      "here": 412,
      "sources": [
       "OpenGameArt"
@@ -842,6 +850,7 @@
       "opengameart-kenney-sound-effect",
       "opengameart-sound-effect",
       "opengameart-sound-effect-10",
+      "opengameart-sound-effect-11",
       "opengameart-sound-effect-2",
       "opengameart-sound-effect-3",
       "opengameart-sound-effect-4",
@@ -858,7 +867,7 @@
      "slug": "concept",
      "title": "Concept art",
      "about": "Sketches and concept pieces",
-     "assets": 166,
+     "assets": 177,
      "here": 112,
      "sources": [
       "OpenGameArt"
@@ -876,7 +885,7 @@
      "slug": "game-other",
      "title": "Other game assets",
      "about": "Documents, fonts and everything else",
-     "assets": 36,
+     "assets": 41,
      "here": 28,
      "sources": [
       "OpenGameArt"
@@ -891,6 +900,6 @@
    ]
   }
  ],
- "assets": 17681,
- "here": 12990
+ "assets": 19232,
+ "here": 13541
 }
