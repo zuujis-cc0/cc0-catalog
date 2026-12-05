@@ -1,6 +1,6 @@
 # Other game assets
 
-Documents, fonts and everything else. **41 assets** from OpenGameArt, 13 still arriving.
+Documents, fonts and everything else. **48 assets** from OpenGameArt, 20 still arriving.
 
 [← All topics](../README.md)
 
@@ -9,7 +9,7 @@ Documents, fonts and everything else. **41 assets** from OpenGameArt, 13 still a
 
 | Repository | Assets in this topic |
 | --- | --: |
-| [opengameart-document](https://github.com/zuujis-cc0/opengameart-document) | 39 |
+| [opengameart-document](https://github.com/zuujis-cc0/opengameart-document) | 46 |
 | [opengameart-kenney-document](https://github.com/zuujis-cc0/opengameart-kenney-document) | 2 |
 
 </details>
@@ -52,22 +52,31 @@ Documents, fonts and everything else. **41 assets** from OpenGameArt, 13 still a
 <td align="center" valign="top" width="16%"><a href="https://github.com/zuujis-cc0/opengameart-document/tree/main/renascence-mono-font-ttf-and-fnt"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-document/main/previews/renascence-mono-font-ttf-and-fnt.png" width="120" alt="Renascence Mono Font (.ttf and .fnt)"></a><br><sub><a href="https://github.com/zuujis-cc0/opengameart-document/tree/main/renascence-mono-font-ttf-and-fnt">Renascence Mono Font (.ttf and .fnt)</a> · <a href="https://opengameart.org/content/renascence-mono-font-ttf-and-fnt">OpenGameArt</a></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://github.com/zuujis-cc0/opengameart-document/tree/main/scratch-damaged-paint-brush"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-document/main/previews/scratch-damaged-paint-brush.png" width="120" alt="Scratch / Damaged Paint Brush"></a><br><sub><a href="https://github.com/zuujis-cc0/opengameart-document/tree/main/scratch-damaged-paint-brush">Scratch / Damaged Paint Brush</a> · <a href="https://opengameart.org/content/scratch-damaged-paint-brush">OpenGameArt</a></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://github.com/zuujis-cc0/opengameart-document/tree/main/vga-colour-palette"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-document/main/previews/vga-colour-palette.png" width="120" alt="VGA Colour Palette"></a><br><sub><a href="https://github.com/zuujis-cc0/opengameart-document/tree/main/vga-colour-palette">VGA Colour Palette</a> · <a href="https://opengameart.org/content/vga-colour-palette">OpenGameArt</a></sub></td>
-<td align="center" valign="top" width="16%"><sub>60 free gimp / krita brushes · <a href="https://opengameart.org/content/60-free-gimp-krita-brushes">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Aseprite palette · <a href="https://opengameart.org/content/aseprite-palette">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>200 Fantasy Names · <a href="https://opengameart.org/content/200-fantasy-names">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>200 Inn Names · <a href="https://opengameart.org/content/200-inn-names">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>200 Town Names · <a href="https://opengameart.org/content/200-town-names">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>60 free gimp / krita brushes · <a href="https://opengameart.org/content/60-free-gimp-krita-brushes">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Aseprite palette · <a href="https://opengameart.org/content/aseprite-palette">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Aspect Ratio Visual Discusion Aids · <a href="https://opengameart.org/content/aspect-ratio-visual-discusion-aids">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Asset Credit Resource List · <a href="https://opengameart.org/content/asset-credit-resource-list">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>BitScript True Type Font · <a href="https://opengameart.org/content/bitscript-true-type-font">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="16%"><sub>Boxfont Vector · <a href="https://opengameart.org/content/boxfont-vector">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>dypkeed font · <a href="https://opengameart.org/content/dypkeed-font">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Font: KenVector Future 2 modified · <a href="https://opengameart.org/content/font-kenvector-future-2-modified">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Fugly Font · <a href="https://opengameart.org/content/fugly-font">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>GIMP Brushes · <a href="https://opengameart.org/content/gimp-brushes">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Godot 3 Tiled Movement Instructions · <a href="https://opengameart.org/content/godot-3-tiled-movement-instructions">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="16%"><sub>Godot 3 Tiled Movement Instructions · <a href="https://opengameart.org/content/godot-3-tiled-movement-instructions">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Minimalist Pixel Fonts · <a href="https://opengameart.org/content/minimalist-pixel-fonts">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>OGAFGJF1 ttf font · <a href="https://opengameart.org/content/ogafgjf1-ttf-font">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>PixelArt Fantasy Font for Construct 2 · <a href="https://opengameart.org/content/pixelart-fantasy-font-for-construct-2">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Sci-Fi Tech Font · <a href="https://opengameart.org/content/sci-fi-tech-font">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Tutorial &amp; Image Pack - Build levels in 2,5D (Sprite Based) · <a href="https://opengameart.org/content/tutorial-image-pack-build-levels-in-25d-sprite-based">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>YandereFont · <a href="https://opengameart.org/content/yanderefont">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 </table>

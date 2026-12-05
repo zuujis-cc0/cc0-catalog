@@ -1,8 +1,8 @@
 # CC0 catalogue
 
-**Every asset mirrored in [zuujis-cc0](https://github.com/zuujis-cc0), grouped by what it is.** 19,232 assets from Poly Haven, ambientCG, OpenGameArt, all public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/): use them in any game, free or paid, no credit needed.
+**Every asset mirrored in [zuujis-cc0](https://github.com/zuujis-cc0), grouped by what it is.** 20,781 assets from Poly Haven, ambientCG, OpenGameArt, all public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/): use them in any game, free or paid, no credit needed.
 
-Each topic page shows every asset with a picture; click one to open its folder, where every file can be opened and saved on its own. The mirror repositories fill themselves, so a few assets may still be arriving. Updated every day from [cc0-mirror](https://github.com/zuujis-cc0/cc0-mirror) (last: 2026-12-04).
+Each topic page shows every asset with a picture; click one to open its folder, where every file can be opened and saved on its own. The mirror repositories fill themselves, so a few assets may still be arriving. Updated every day from [cc0-mirror](https://github.com/zuujis-cc0/cc0-mirror) (last: 2026-12-05).
 
 ## 🧱 Textures and materials
 
@@ -42,7 +42,7 @@ Each topic page shows every asset with a picture; click one to open its folder, 
 <td align="center" valign="top" width="25%"><a href="topics/sky-day.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/ambientcg-hdris-3/main/previews/DaySkyHDRI037A.png" width="140" alt=""></a><br><b><a href="topics/sky-day.md">Daytime skies</a></b><br><sub>231 assets · Poly Haven, ambientCG</sub></td>
 <td align="center" valign="top" width="25%"><a href="topics/sky-night.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/ambientcg-hdris-5/main/previews/EveningSkyHDRI020A.png" width="140" alt=""></a><br><b><a href="topics/sky-night.md">Sunset and night</a></b><br><sub>131 assets · ambientCG</sub></td>
 <td align="center" valign="top" width="25%"><a href="topics/scene-nature.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/polyhaven-hdris-parks-and-gardens/main/previews/greenwich_park_03.webp" width="140" alt=""></a><br><b><a href="topics/scene-nature.md">Countryside and nature</a></b><br><sub>459 assets · Poly Haven</sub></td>
-<td align="center" valign="top" width="25%"><a href="topics/scene-town.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/polyhaven-hdris-industrial/main/previews/future_parking.webp" width="140" alt=""></a><br><b><a href="topics/scene-town.md">Towns and industry</a></b><br><sub>242 assets · Poly Haven</sub></td>
+<td align="center" valign="top" width="25%"><a href="topics/scene-town.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/polyhaven-hdris-industrial/main/previews/future_parking.webp" width="140" alt=""></a><br><b><a href="topics/scene-town.md">Towns and industry</a></b><br><sub>243 assets · Poly Haven</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="topics/scene-outdoor.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/ambientcg-hdris/main/previews/DayEnvironmentHDRI040.png" width="140" alt=""></a><br><b><a href="topics/scene-outdoor.md">Other outdoor scenes</a></b><br><sub>118 assets · ambientCG</sub></td>
@@ -70,15 +70,15 @@ Each topic page shows every asset with a picture; click one to open its folder, 
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="topics/art-2d.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-23/main/previews/fiery-explosion.png" width="140" alt=""></a><br><b><a href="topics/art-2d.md">2D art and sprites</a></b><br><sub>6,316 assets · OpenGameArt</sub></td>
-<td align="center" valign="top" width="25%"><a href="topics/art-3d.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-3d-art-19/main/previews/electric-guitar-blender.jpg" width="140" alt=""></a><br><b><a href="topics/art-3d.md">3D game art</a></b><br><sub>2,203 assets · OpenGameArt</sub></td>
-<td align="center" valign="top" width="25%"><a href="topics/game-textures.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-texture-5/main/previews/free-textures-pack-69.jpg" width="140" alt=""></a><br><b><a href="topics/game-textures.md">Game textures</a></b><br><sub>563 assets · OpenGameArt</sub></td>
-<td align="center" valign="top" width="25%"><a href="topics/music.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-69/main/previews/fishspit.png" width="140" alt=""></a><br><b><a href="topics/music.md">Music</a></b><br><sub>3,978 assets · OpenGameArt</sub></td>
+<td align="center" valign="top" width="25%"><a href="topics/art-2d.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-19/main/previews/explosion-animation-1.png" width="140" alt=""></a><br><b><a href="topics/art-2d.md">2D art and sprites</a></b><br><sub>7,280 assets · OpenGameArt</sub></td>
+<td align="center" valign="top" width="25%"><a href="topics/art-3d.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-3d-art-14/main/previews/fish-rocket-launcher.png" width="140" alt=""></a><br><b><a href="topics/art-3d.md">3D game art</a></b><br><sub>2,468 assets · OpenGameArt</sub></td>
+<td align="center" valign="top" width="25%"><a href="topics/game-textures.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-texture-19/main/previews/free-textures-pack-66.jpg" width="140" alt=""></a><br><b><a href="topics/game-textures.md">Game textures</a></b><br><sub>682 assets · OpenGameArt</sub></td>
+<td align="center" valign="top" width="25%"><a href="topics/music.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-63/main/previews/eye-of-the-storm-0.png" width="140" alt=""></a><br><b><a href="topics/music.md">Music</a></b><br><sub>4,106 assets · OpenGameArt</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="topics/sounds.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-sound-effect-9/main/previews/donkey-bray.png" width="140" alt=""></a><br><b><a href="topics/sounds.md">Sound effects</a></b><br><sub>624 assets · OpenGameArt</sub></td>
-<td align="center" valign="top" width="25%"><a href="topics/concept.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-concept-art/main/previews/creature-with-blade-arms.png" width="140" alt=""></a><br><b><a href="topics/concept.md">Concept art</a></b><br><sub>177 assets · OpenGameArt</sub></td>
-<td align="center" valign="top" width="25%"><a href="topics/game-other.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-document/main/previews/ggbotnet-fonts-cc0-all-in-1.png" width="140" alt=""></a><br><b><a href="topics/game-other.md">Other game assets</a></b><br><sub>41 assets · OpenGameArt</sub></td>
+<td align="center" valign="top" width="25%"><a href="topics/sounds.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-sound-effect-9/main/previews/donkey-bray.png" width="140" alt=""></a><br><b><a href="topics/sounds.md">Sound effects</a></b><br><sub>680 assets · OpenGameArt</sub></td>
+<td align="center" valign="top" width="25%"><a href="topics/concept.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-concept-art/main/previews/elven-archer-concept-art.jpg" width="140" alt=""></a><br><b><a href="topics/concept.md">Concept art</a></b><br><sub>186 assets · OpenGameArt</sub></td>
+<td align="center" valign="top" width="25%"><a href="topics/game-other.md"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-document/main/previews/ggbotnet-fonts-cc0-all-in-1.png" width="140" alt=""></a><br><b><a href="topics/game-other.md">Other game assets</a></b><br><sub>48 assets · OpenGameArt</sub></td>
 </tr>
 </table>
 
@@ -86,9 +86,9 @@ Each topic page shows every asset with a picture; click one to open its folder, 
 
 | Source | Assets | Repositories | Filled |
 | --- | --: | --: | --: |
-| [Poly Haven](https://github.com/orgs/zuujis-cc0/repositories?q=polyhaven-) | 2,396 | 64 | 64 |
+| [Poly Haven](https://github.com/orgs/zuujis-cc0/repositories?q=polyhaven-) | 2,397 | 64 | 64 |
 | [ambientCG](https://github.com/orgs/zuujis-cc0/repositories?q=ambientcg-) | 2,934 | 108 | 107 |
-| [OpenGameArt](https://github.com/orgs/zuujis-cc0/repositories?q=opengameart-) | 13,902 | 172 | 113 |
+| [OpenGameArt](https://github.com/orgs/zuujis-cc0/repositories?q=opengameart-) | 15,450 | 190 | 140 |
 
 ---
 

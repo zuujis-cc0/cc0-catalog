@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "org": "zuujis-cc0",
  "sections": [
   {
@@ -443,8 +443,8 @@
      "slug": "scene-town",
      "title": "Towns and industry",
      "about": "Streets, towns, industrial sites and ruins",
-     "assets": 242,
-     "here": 242,
+     "assets": 243,
+     "here": 243,
      "sources": [
       "Poly Haven"
      ],
@@ -631,8 +631,8 @@
      "slug": "art-2d",
      "title": "2D art and sprites",
      "about": "Sprites, tiles, interfaces and backgrounds",
-     "assets": 6316,
-     "here": 3865,
+     "assets": 7280,
+     "here": 4420,
      "sources": [
       "OpenGameArt"
      ],
@@ -657,7 +657,11 @@
       "opengameart-2d-art-25",
       "opengameart-2d-art-26",
       "opengameart-2d-art-27",
+      "opengameart-2d-art-28",
+      "opengameart-2d-art-29",
       "opengameart-2d-art-3",
+      "opengameart-2d-art-30",
+      "opengameart-2d-art-31",
       "opengameart-2d-art-4",
       "opengameart-2d-art-5",
       "opengameart-2d-art-6",
@@ -667,14 +671,14 @@
       "opengameart-kenney-2d-art"
      ],
      "page": "topics/art-2d.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-23/main/previews/fiery-explosion.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-19/main/previews/explosion-animation-1.png"
     },
     {
      "slug": "art-3d",
      "title": "3D game art",
      "about": "Game-ready models and packs",
-     "assets": 2203,
-     "here": 1149,
+     "assets": 2468,
+     "here": 1907,
      "sources": [
       "OpenGameArt"
      ],
@@ -696,6 +700,10 @@
       "opengameart-3d-art-22",
       "opengameart-3d-art-23",
       "opengameart-3d-art-24",
+      "opengameart-3d-art-25",
+      "opengameart-3d-art-26",
+      "opengameart-3d-art-27",
+      "opengameart-3d-art-28",
       "opengameart-3d-art-3",
       "opengameart-3d-art-4",
       "opengameart-3d-art-5",
@@ -708,14 +716,14 @@
       "opengameart-quaternius-3d-art-2"
      ],
      "page": "topics/art-3d.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-3d-art-19/main/previews/electric-guitar-blender.jpg"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-3d-art-14/main/previews/fish-rocket-launcher.png"
     },
     {
      "slug": "game-textures",
      "title": "Game textures",
      "about": "Textures made for games",
-     "assets": 563,
-     "here": 281,
+     "assets": 682,
+     "here": 448,
      "sources": [
       "OpenGameArt"
      ],
@@ -733,6 +741,15 @@
       "opengameart-texture-18",
       "opengameart-texture-19",
       "opengameart-texture-2",
+      "opengameart-texture-20",
+      "opengameart-texture-21",
+      "opengameart-texture-22",
+      "opengameart-texture-23",
+      "opengameart-texture-24",
+      "opengameart-texture-25",
+      "opengameart-texture-26",
+      "opengameart-texture-27",
+      "opengameart-texture-28",
       "opengameart-texture-3",
       "opengameart-texture-4",
       "opengameart-texture-5",
@@ -742,14 +759,14 @@
       "opengameart-texture-9"
      ],
      "page": "topics/game-textures.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-texture-5/main/previews/free-textures-pack-69.jpg"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-texture-19/main/previews/free-textures-pack-66.jpg"
     },
     {
      "slug": "music",
      "title": "Music",
      "about": "Songs and loops",
-     "assets": 3978,
-     "here": 2369,
+     "assets": 4106,
+     "here": 2962,
      "sources": [
       "OpenGameArt"
      ],
@@ -832,16 +849,17 @@
       "opengameart-music-78",
       "opengameart-music-79",
       "opengameart-music-8",
+      "opengameart-music-80",
       "opengameart-music-9"
      ],
      "page": "topics/music.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-69/main/previews/fishspit.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-63/main/previews/eye-of-the-storm-0.png"
     },
     {
      "slug": "sounds",
      "title": "Sound effects",
      "about": "Effects for games",
-     "assets": 624,
+     "assets": 680,
      "here": 412,
      "sources": [
       "OpenGameArt"
@@ -867,8 +885,8 @@
      "slug": "concept",
      "title": "Concept art",
      "about": "Sketches and concept pieces",
-     "assets": 177,
-     "here": 112,
+     "assets": 186,
+     "here": 186,
      "sources": [
       "OpenGameArt"
      ],
@@ -879,13 +897,13 @@
       "opengameart-concept-art-4"
      ],
      "page": "topics/concept.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-concept-art/main/previews/creature-with-blade-arms.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-concept-art/main/previews/elven-archer-concept-art.jpg"
     },
     {
      "slug": "game-other",
      "title": "Other game assets",
      "about": "Documents, fonts and everything else",
-     "assets": 41,
+     "assets": 48,
      "here": 28,
      "sources": [
       "OpenGameArt"
@@ -900,6 +918,6 @@
    ]
   }
  ],
- "assets": 19232,
- "here": 13541
+ "assets": 20781,
+ "here": 15689
 }
