@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "org": "zuujis-cc0",
  "sections": [
   {
@@ -631,8 +631,8 @@
      "slug": "art-2d",
      "title": "2D art and sprites",
      "about": "Sprites, tiles, interfaces and backgrounds",
-     "assets": 7280,
-     "here": 4420,
+     "assets": 8092,
+     "here": 4721,
      "sources": [
       "OpenGameArt"
      ],
@@ -662,6 +662,7 @@
       "opengameart-2d-art-3",
       "opengameart-2d-art-30",
       "opengameart-2d-art-31",
+      "opengameart-2d-art-32",
       "opengameart-2d-art-4",
       "opengameart-2d-art-5",
       "opengameart-2d-art-6",
@@ -671,14 +672,14 @@
       "opengameart-kenney-2d-art"
      ],
      "page": "topics/art-2d.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-19/main/previews/explosion-animation-1.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-26/main/previews/dungeon-tile-set.png"
     },
     {
      "slug": "art-3d",
      "title": "3D game art",
      "about": "Game-ready models and packs",
-     "assets": 2468,
-     "here": 1907,
+     "assets": 2832,
+     "here": 2038,
      "sources": [
       "OpenGameArt"
      ],
@@ -704,6 +705,7 @@
       "opengameart-3d-art-26",
       "opengameart-3d-art-27",
       "opengameart-3d-art-28",
+      "opengameart-3d-art-29",
       "opengameart-3d-art-3",
       "opengameart-3d-art-4",
       "opengameart-3d-art-5",
@@ -716,14 +718,14 @@
       "opengameart-quaternius-3d-art-2"
      ],
      "page": "topics/art-3d.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-3d-art-14/main/previews/fish-rocket-launcher.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-3d-art-12/main/previews/fishing-pole.jpg"
     },
     {
      "slug": "game-textures",
      "title": "Game textures",
      "about": "Textures made for games",
-     "assets": 682,
-     "here": 448,
+     "assets": 1138,
+     "here": 455,
      "sources": [
       "OpenGameArt"
      ],
@@ -750,7 +752,9 @@
       "opengameart-texture-26",
       "opengameart-texture-27",
       "opengameart-texture-28",
+      "opengameart-texture-29",
       "opengameart-texture-3",
+      "opengameart-texture-30",
       "opengameart-texture-4",
       "opengameart-texture-5",
       "opengameart-texture-6",
@@ -759,14 +763,14 @@
       "opengameart-texture-9"
      ],
      "page": "topics/game-textures.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-texture-19/main/previews/free-textures-pack-66.jpg"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-texture-12/main/previews/forest-ground-texture.jpg"
     },
     {
      "slug": "music",
      "title": "Music",
      "about": "Songs and loops",
-     "assets": 4106,
-     "here": 2962,
+     "assets": 4264,
+     "here": 3256,
      "sources": [
       "OpenGameArt"
      ],
@@ -850,17 +854,18 @@
       "opengameart-music-79",
       "opengameart-music-8",
       "opengameart-music-80",
+      "opengameart-music-81",
       "opengameart-music-9"
      ],
      "page": "topics/music.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-63/main/previews/eye-of-the-storm-0.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-74/main/previews/fast-pulse.png"
     },
     {
      "slug": "sounds",
      "title": "Sound effects",
      "about": "Effects for games",
-     "assets": 680,
-     "here": 412,
+     "assets": 905,
+     "here": 579,
      "sources": [
       "OpenGameArt"
      ],
@@ -869,6 +874,7 @@
       "opengameart-sound-effect",
       "opengameart-sound-effect-10",
       "opengameart-sound-effect-11",
+      "opengameart-sound-effect-12",
       "opengameart-sound-effect-2",
       "opengameart-sound-effect-3",
       "opengameart-sound-effect-4",
@@ -879,13 +885,13 @@
       "opengameart-sound-effect-9"
      ],
      "page": "topics/sounds.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-sound-effect-9/main/previews/donkey-bray.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-sound-effect-8/main/previews/dog-growl.png"
     },
     {
      "slug": "concept",
      "title": "Concept art",
      "about": "Sketches and concept pieces",
-     "assets": 186,
+     "assets": 268,
      "here": 186,
      "sources": [
       "OpenGameArt"
@@ -903,7 +909,7 @@
      "slug": "game-other",
      "title": "Other game assets",
      "about": "Documents, fonts and everything else",
-     "assets": 48,
+     "assets": 54,
      "here": 28,
      "sources": [
       "OpenGameArt"
@@ -918,6 +924,6 @@
    ]
   }
  ],
- "assets": 20781,
- "here": 15689
+ "assets": 22884,
+ "here": 16589
 }

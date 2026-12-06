@@ -1,6 +1,6 @@
 # Other game assets
 
-Documents, fonts and everything else. **48 assets** from OpenGameArt, 20 still arriving.
+Documents, fonts and everything else. **54 assets** from OpenGameArt, 26 still arriving.
 
 [← All topics](../README.md)
 
@@ -9,7 +9,7 @@ Documents, fonts and everything else. **48 assets** from OpenGameArt, 20 still a
 
 | Repository | Assets in this topic |
 | --- | --: |
-| [opengameart-document](https://github.com/zuujis-cc0/opengameart-document) | 46 |
+| [opengameart-document](https://github.com/zuujis-cc0/opengameart-document) | 52 |
 | [opengameart-kenney-document](https://github.com/zuujis-cc0/opengameart-kenney-document) | 2 |
 
 </details>
@@ -65,16 +65,24 @@ Documents, fonts and everything else. **48 assets** from OpenGameArt, 20 still a
 </tr>
 <tr>
 <td align="center" valign="top" width="16%"><sub>Boxfont Vector · <a href="https://opengameart.org/content/boxfont-vector">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Boxy Bold - TrueType Font · <a href="https://opengameart.org/content/boxy-bold-truetype-font">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>dypkeed font · <a href="https://opengameart.org/content/dypkeed-font">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Font: KenVector Future 2 modified · <a href="https://opengameart.org/content/font-kenvector-future-2-modified">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Fugly Font · <a href="https://opengameart.org/content/fugly-font">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>GIMP Brushes · <a href="https://opengameart.org/content/gimp-brushes">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Godot 3 Tiled Movement Instructions · <a href="https://opengameart.org/content/godot-3-tiled-movement-instructions">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Godot 3 Tiled Movement Instructions · <a href="https://opengameart.org/content/godot-3-tiled-movement-instructions">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Hit movement from a video · <a href="https://opengameart.org/content/hit-movement-from-a-video">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>InDesign Files for an African/fantasy inspired book [Spears of the Dawn] · <a href="https://opengameart.org/content/indesign-files-for-an-africanfantasy-inspired-book-spears-of-the-dawn">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Minimalist Pixel Fonts · <a href="https://opengameart.org/content/minimalist-pixel-fonts">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Name Generator with lists · <a href="https://opengameart.org/content/name-generator-with-lists">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>OGAFGJF1 ttf font · <a href="https://opengameart.org/content/ogafgjf1-ttf-font">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="16%"><sub>Old typewriter font · <a href="https://opengameart.org/content/old-typewriter-font">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>PixelArt Fantasy Font for Construct 2 · <a href="https://opengameart.org/content/pixelart-fantasy-font-for-construct-2">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Roguelike Font · <a href="https://opengameart.org/content/roguelike-font">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Sci-Fi Tech Font · <a href="https://opengameart.org/content/sci-fi-tech-font">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Tutorial &amp; Image Pack - Build levels in 2,5D (Sprite Based) · <a href="https://opengameart.org/content/tutorial-image-pack-build-levels-in-25d-sprite-based">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>YandereFont · <a href="https://opengameart.org/content/yanderefont">OpenGameArt</a><br><i>arriving soon</i></sub></td>
