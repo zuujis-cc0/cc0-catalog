@@ -1,11 +1,11 @@
 # Brick and block
 
-Brick walls, blocks and painted brick. **303 assets** from Poly Haven, ambientCG.
+Brick walls, blocks and painted brick. **304 assets** from Poly Haven, ambientCG.
 
 [← All topics](../README.md) · Page **1** · [2](brick-2.md)
 
 <details>
-<summary>In 12 repositories</summary>
+<summary>In 13 repositories</summary>
 
 | Repository | Assets in this topic |
 | --- | --: |
@@ -21,6 +21,7 @@ Brick walls, blocks and painted brick. **303 assets** from Poly Haven, ambientCG
 | [polyhaven-textures-brick-and-block-2](https://github.com/zuujis-cc0/polyhaven-textures-brick-and-block-2) | 40 |
 | [polyhaven-textures-brick-and-block-3](https://github.com/zuujis-cc0/polyhaven-textures-brick-and-block-3) | 36 |
 | [polyhaven-textures-brick-and-block-4](https://github.com/zuujis-cc0/polyhaven-textures-brick-and-block-4) | 41 |
+| [polyhaven-textures-brick-and-block-5](https://github.com/zuujis-cc0/polyhaven-textures-brick-and-block-5) | 1 |
 
 </details>
 

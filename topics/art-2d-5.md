@@ -1,6 +1,6 @@
 # 2D art and sprites
 
-Sprites, tiles, interfaces and backgrounds. **8,092 assets** from OpenGameArt, 3,371 still arriving.
+Sprites, tiles, interfaces and backgrounds. **8,094 assets** from OpenGameArt, 3,373 still arriving.
 
 [← All topics](../README.md) · Page [1](art-2d.md) · [2](art-2d-2.md) · [3](art-2d-3.md) · [4](art-2d-4.md) · **5** · [6](art-2d-6.md) · [7](art-2d-7.md) · [8](art-2d-8.md) · [9](art-2d-9.md) · [10](art-2d-10.md) · [11](art-2d-11.md) · [12](art-2d-12.md) · [13](art-2d-13.md) · [14](art-2d-14.md) · [15](art-2d-15.md) · [16](art-2d-16.md) · [17](art-2d-17.md) · [18](art-2d-18.md) · [19](art-2d-19.md) · [20](art-2d-20.md) · [21](art-2d-21.md) · [22](art-2d-22.md) · [23](art-2d-23.md) · [24](art-2d-24.md) · [25](art-2d-25.md) · [26](art-2d-26.md) · [27](art-2d-27.md) · [28](art-2d-28.md) · [29](art-2d-29.md) · [30](art-2d-30.md) · [31](art-2d-31.md) · [32](art-2d-32.md) · [33](art-2d-33.md) · [34](art-2d-34.md)
 
