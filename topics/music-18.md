@@ -1,6 +1,6 @@
 # Music
 
-Songs and loops. **4,268 assets** from OpenGameArt, 758 still arriving.
+Songs and loops. **4,268 assets** from OpenGameArt, 692 still arriving.
 
 [← All topics](../README.md) · Page [1](music.md) · [2](music-2.md) · [3](music-3.md) · [4](music-4.md) · [5](music-5.md) · [6](music-6.md) · [7](music-7.md) · [8](music-8.md) · [9](music-9.md) · [10](music-10.md) · [11](music-11.md) · [12](music-12.md) · [13](music-13.md) · [14](music-14.md) · [15](music-15.md) · [16](music-16.md) · [17](music-17.md) · **18**
 

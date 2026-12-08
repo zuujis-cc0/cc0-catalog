@@ -1,6 +1,6 @@
 # 2D art and sprites
 
-Sprites, tiles, interfaces and backgrounds. **8,094 assets** from OpenGameArt, 3,373 still arriving.
+Sprites, tiles, interfaces and backgrounds. **8,097 assets** from OpenGameArt, 3,376 still arriving.
 
 [← All topics](../README.md) · Page [1](art-2d.md) · [2](art-2d-2.md) · [3](art-2d-3.md) · [4](art-2d-4.md) · [5](art-2d-5.md) · [6](art-2d-6.md) · [7](art-2d-7.md) · [8](art-2d-8.md) · [9](art-2d-9.md) · [10](art-2d-10.md) · [11](art-2d-11.md) · [12](art-2d-12.md) · [13](art-2d-13.md) · [14](art-2d-14.md) · [15](art-2d-15.md) · [16](art-2d-16.md) · [17](art-2d-17.md) · [18](art-2d-18.md) · [19](art-2d-19.md) · [20](art-2d-20.md) · [21](art-2d-21.md) · [22](art-2d-22.md) · [23](art-2d-23.md) · [24](art-2d-24.md) · [25](art-2d-25.md) · **26** · [27](art-2d-27.md) · [28](art-2d-28.md) · [29](art-2d-29.md) · [30](art-2d-30.md) · [31](art-2d-31.md) · [32](art-2d-32.md) · [33](art-2d-33.md) · [34](art-2d-34.md)
 
@@ -259,71 +259,71 @@ Sprites, tiles, interfaces and backgrounds. **8,094 assets** from OpenGameArt, 3
 <td align="center" valign="top" width="16%"><sub>Isometric Furniture · <a href="https://opengameart.org/content/isometric-furniture">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Isometric Furniture and Walls · <a href="https://opengameart.org/content/isometric-furniture-and-walls">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Isometric gold coin piles · <a href="https://opengameart.org/content/isometric-gold-coin-piles">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Isometric high rise building - real estates offices · <a href="https://opengameart.org/content/isometric-high-rise-building-real-estates-offices">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Isometric high rise building · <a href="https://opengameart.org/content/isometric-high-rise-building">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Isometric high rise building - real estates offices · <a href="https://opengameart.org/content/isometric-high-rise-building-real-estates-offices">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Isometric high rise building 2 · <a href="https://opengameart.org/content/isometric-high-rise-building-2">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Isometric Lab/Maintenance Room · <a href="https://opengameart.org/content/isometric-labmaintenance-room">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Isometric Mail Box · <a href="https://opengameart.org/content/isometric-mail-box">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>isometric medieval buildings · <a href="https://opengameart.org/content/isometric-medieval-buildings">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Isometric multi-family building · <a href="https://opengameart.org/content/isometric-multi-family-building">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Isometric Painted Game Assets · <a href="https://opengameart.org/content/isometric-painted-game-assets">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Isometric Picnic Table · <a href="https://opengameart.org/content/isometric-picnic-table">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Isometric Painted Game Assets · <a href="https://opengameart.org/content/isometric-painted-game-assets">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Isometric Picnic Table · <a href="https://opengameart.org/content/isometric-picnic-table">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Isometric Pixel Church + Peasantly Home · <a href="https://opengameart.org/content/isometric-pixel-church-peasantly-home">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Isometric pixel room · <a href="https://opengameart.org/content/isometric-pixel-room">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Isometric Plate · <a href="https://opengameart.org/content/isometric-plate">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Isometric powertowers · <a href="https://opengameart.org/content/isometric-powertowers">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>isometric spikes · <a href="https://opengameart.org/content/isometric-spikes">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Isometric Stone Soup · <a href="https://opengameart.org/content/isometric-stone-soup">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>isometric spikes · <a href="https://opengameart.org/content/isometric-spikes">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Isometric Stone Soup · <a href="https://opengameart.org/content/isometric-stone-soup">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Isometric Table · <a href="https://opengameart.org/content/isometric-table">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Isometric tank · <a href="https://opengameart.org/content/isometric-tank">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Isometric tiles [ Cubes ] · <a href="https://opengameart.org/content/isometric-tiles-cubes">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Item Popup Starburst · <a href="https://opengameart.org/content/item-popup-starburst">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Item Ruby, Banana, Star · <a href="https://opengameart.org/content/item-ruby-banana-star">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Items and elements · <a href="https://opengameart.org/content/items-and-elements">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Item Ruby, Banana, Star · <a href="https://opengameart.org/content/item-ruby-banana-star">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Items and elements · <a href="https://opengameart.org/content/items-and-elements">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Ivy border · <a href="https://opengameart.org/content/ivy-border">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Jailhouse · <a href="https://opengameart.org/content/jailhouse">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Jampa Beat&#x27;em up Guys · <a href="https://opengameart.org/content/jampa-beatem-up-guys">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>January Dusk · <a href="https://opengameart.org/content/january-dusk">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Japanese buildings - isometric strategy game mockup · <a href="https://opengameart.org/content/japanese-buildings-isometric-strategy-game-mockup">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Japanese Kana · <a href="https://opengameart.org/content/japanese-kana">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Japanese buildings - isometric strategy game mockup · <a href="https://opengameart.org/content/japanese-buildings-isometric-strategy-game-mockup">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Japanese Kana · <a href="https://opengameart.org/content/japanese-kana">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Japanese Room · <a href="https://opengameart.org/content/japanese-room">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Jaziu · <a href="https://opengameart.org/content/jaziu">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Jdun · <a href="https://opengameart.org/content/jdun">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Jelly Toast · <a href="https://opengameart.org/content/jelly-toast">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Jellybot enemies · <a href="https://opengameart.org/content/jellybot-enemies">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Jet Fighter Concept · <a href="https://opengameart.org/content/jet-fighter-concept">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Jellybot enemies · <a href="https://opengameart.org/content/jellybot-enemies">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Jet Fighter Concept · <a href="https://opengameart.org/content/jet-fighter-concept">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Jet Plane Sprites, Effects, and Tilesets · <a href="https://opengameart.org/content/jet-plane-sprites-effects-and-tilesets">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Jill The Roe · <a href="https://opengameart.org/content/jill-the-roe">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Jimmy Cartoon Head · <a href="https://opengameart.org/content/jimmy-cartoon-head">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>JIMP Package from Open Bundle · <a href="https://opengameart.org/content/jimp-package-from-open-bundle">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Journal · <a href="https://opengameart.org/content/journal">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Joystick Arcade · <a href="https://opengameart.org/content/joystick-arcade">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Journal · <a href="https://opengameart.org/content/journal">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>Joystick Arcade · <a href="https://opengameart.org/content/joystick-arcade">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>JTTS SId drawling · <a href="https://opengameart.org/content/jtts-sid-drawling">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>July Minijam (Flotsam in the darkness) · <a href="https://opengameart.org/content/july-minijam-flotsam-in-the-darkness">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Jump&#x27;n&#x27;Gun · <a href="https://opengameart.org/content/jumpngun">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Jumping Blob · <a href="https://opengameart.org/content/jumping-blob">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Jumping Explorer · <a href="https://opengameart.org/content/jumping-explorer">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>jungle-themed platformer textures · <a href="https://opengameart.org/content/jungle-themed-platformer-textures">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Jumping Explorer · <a href="https://opengameart.org/content/jumping-explorer">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>jungle-themed platformer textures · <a href="https://opengameart.org/content/jungle-themed-platformer-textures">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Just another RPG character base · <a href="https://opengameart.org/content/just-another-rpg-character-base">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Just some 32x32 tiles · <a href="https://opengameart.org/content/just-some-32x32-tiles">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>jut sum of da stuff I did for an abandoned project · <a href="https://opengameart.org/content/jut-sum-of-da-stuff-i-did-for-an-abandoned-project">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Katie · <a href="https://opengameart.org/content/katie">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Kawaii must die · <a href="https://opengameart.org/content/kawaii-must-die">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Kenney 16x16 · <a href="https://opengameart.org/content/kenney-16x16">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 </table>
 

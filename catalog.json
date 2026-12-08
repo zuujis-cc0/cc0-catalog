@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "org": "zuujis-cc0",
  "sections": [
   {
@@ -168,8 +168,8 @@
      "slug": "walls",
      "title": "Concrete, plaster and walls",
      "about": "Concrete, plaster, facades and wallpaper",
-     "assets": 267,
-     "here": 267,
+     "assets": 283,
+     "here": 283,
      "sources": [
       "Poly Haven",
       "ambientCG"
@@ -179,19 +179,21 @@
       "ambientcg-materials-concrete-2",
       "ambientcg-materials-concrete-3",
       "ambientcg-materials-facade",
+      "ambientcg-materials-facade-2",
       "ambientcg-materials-more-4",
       "ambientcg-materials-more-5",
       "ambientcg-materials-more-6",
       "ambientcg-materials-more-8",
       "ambientcg-materials-painted-plaster",
       "ambientcg-substances",
+      "ambientcg-substances-2",
       "polyhaven-textures-concrete",
       "polyhaven-textures-concrete-2",
       "polyhaven-textures-concrete-3",
       "polyhaven-textures-concrete-4"
      ],
      "page": "topics/walls.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/polyhaven-textures-concrete/main/previews/concrete_floor_worn_02.webp"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/polyhaven-textures-concrete/main/previews/concrete_slab_wall_02.webp"
     },
     {
      "slug": "ground",
@@ -632,7 +634,7 @@
      "slug": "art-2d",
      "title": "2D art and sprites",
      "about": "Sprites, tiles, interfaces and backgrounds",
-     "assets": 8094,
+     "assets": 8097,
      "here": 4721,
      "sources": [
       "OpenGameArt"
@@ -679,8 +681,8 @@
      "slug": "art-3d",
      "title": "3D game art",
      "about": "Game-ready models and packs",
-     "assets": 2832,
-     "here": 2076,
+     "assets": 2834,
+     "here": 2181,
      "sources": [
       "OpenGameArt"
      ],
@@ -719,14 +721,14 @@
       "opengameart-quaternius-3d-art-2"
      ],
      "page": "topics/art-3d.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-3d-art-19/main/previews/female-body.jpg"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-3d-art-26/main/previews/fire-extinguisher.jpg"
     },
     {
      "slug": "game-textures",
      "title": "Game textures",
      "about": "Textures made for games",
      "assets": 1138,
-     "here": 592,
+     "here": 1005,
      "sources": [
       "OpenGameArt"
      ],
@@ -764,14 +766,14 @@
       "opengameart-texture-9"
      ],
      "page": "topics/game-textures.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-texture-23/main/previews/free-urban-textures-buildings-apartments-shop-fronts.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-texture-30/main/previews/golgotha-effects-textures-smokepuff1jpg.jpg"
     },
     {
      "slug": "music",
      "title": "Music",
      "about": "Songs and loops",
      "assets": 4268,
-     "here": 3510,
+     "here": 3576,
      "sources": [
       "OpenGameArt"
      ],
@@ -859,7 +861,7 @@
       "opengameart-music-9"
      ],
      "page": "topics/music.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-33/main/previews/escaping-from-noobus.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-48/main/previews/emotional-no-tritones.png"
     },
     {
      "slug": "sounds",
@@ -925,6 +927,6 @@
    ]
   }
  ],
- "assets": 22891,
- "here": 17266
+ "assets": 22912,
+ "here": 17866
 }
