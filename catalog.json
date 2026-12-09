@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "org": "zuujis-cc0",
  "sections": [
   {
@@ -481,8 +481,8 @@
      "slug": "scene-indoor",
      "title": "Interiors and studios",
      "about": "Rooms, halls and photo studios for lighting objects",
-     "assets": 263,
-     "here": 263,
+     "assets": 264,
+     "here": 264,
      "sources": [
       "Poly Haven",
       "ambientCG"
@@ -634,7 +634,7 @@
      "slug": "art-2d",
      "title": "2D art and sprites",
      "about": "Sprites, tiles, interfaces and backgrounds",
-     "assets": 8097,
+     "assets": 8098,
      "here": 4721,
      "sources": [
       "OpenGameArt"
@@ -728,7 +728,7 @@
      "title": "Game textures",
      "about": "Textures made for games",
      "assets": 1138,
-     "here": 1005,
+     "here": 1044,
      "sources": [
       "OpenGameArt"
      ],
@@ -766,14 +766,14 @@
       "opengameart-texture-9"
      ],
      "page": "topics/game-textures.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-texture-30/main/previews/golgotha-effects-textures-smokepuff1jpg.jpg"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-texture-30/main/previews/golgotha-effects-textures-lilfire1jpg.jpg"
     },
     {
      "slug": "music",
      "title": "Music",
      "about": "Songs and loops",
      "assets": 4268,
-     "here": 3576,
+     "here": 3753,
      "sources": [
       "OpenGameArt"
      ],
@@ -861,7 +861,7 @@
       "opengameart-music-9"
      ],
      "page": "topics/music.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-48/main/previews/emotional-no-tritones.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-4/main/previews/evil-awaits.png"
     },
     {
      "slug": "sounds",
@@ -927,6 +927,6 @@
    ]
   }
  ],
- "assets": 22912,
- "here": 17866
+ "assets": 22914,
+ "here": 18083
 }
