@@ -1,10 +1,18 @@
 # 2D art and sprites
 
-Sprites, tiles, interfaces and backgrounds. **8,098 assets** from OpenGameArt, 3,377 still arriving.
+Sprites, tiles, interfaces and backgrounds. **8,104 assets** from OpenGameArt, 3,383 still arriving.
 
 [← All topics](../README.md) · Page [1](art-2d.md) · [2](art-2d-2.md) · [3](art-2d-3.md) · [4](art-2d-4.md) · [5](art-2d-5.md) · [6](art-2d-6.md) · [7](art-2d-7.md) · [8](art-2d-8.md) · [9](art-2d-9.md) · [10](art-2d-10.md) · [11](art-2d-11.md) · [12](art-2d-12.md) · [13](art-2d-13.md) · [14](art-2d-14.md) · [15](art-2d-15.md) · [16](art-2d-16.md) · [17](art-2d-17.md) · [18](art-2d-18.md) · [19](art-2d-19.md) · [20](art-2d-20.md) · [21](art-2d-21.md) · [22](art-2d-22.md) · [23](art-2d-23.md) · [24](art-2d-24.md) · [25](art-2d-25.md) · [26](art-2d-26.md) · [27](art-2d-27.md) · [28](art-2d-28.md) · [29](art-2d-29.md) · [30](art-2d-30.md) · [31](art-2d-31.md) · [32](art-2d-32.md) · **33** · [34](art-2d-34.md)
 
 <table>
+<tr>
+<td align="center" valign="top" width="16%"><sub>The Observer | Journey to the Sun submission · <a href="https://opengameart.org/content/the-observer-journey-to-the-sun-submission">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>the only thing I live for · <a href="https://opengameart.org/content/the-only-thing-i-live-for">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>The Pixel Tree · <a href="https://opengameart.org/content/the-pixel-tree">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>The Placeholder · <a href="https://opengameart.org/content/the-placeholder">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>The Robot - Free Sprite · <a href="https://opengameart.org/content/the-robot-free-sprite">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+<td align="center" valign="top" width="16%"><sub>The Rotating Eyeball · <a href="https://opengameart.org/content/the-rotating-eyeball">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+</tr>
 <tr>
 <td align="center" valign="top" width="16%"><sub>The Secret Key · <a href="https://opengameart.org/content/the-secret-key">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>The Sprite Stuff · <a href="https://opengameart.org/content/the-sprite-stuff">OpenGameArt</a><br><i>arriving soon</i></sub></td>
@@ -316,14 +324,6 @@ Sprites, tiles, interfaces and backgrounds. **8,098 assets** from OpenGameArt, 3
 <td align="center" valign="top" width="16%"><sub>Vampire Smiley · <a href="https://opengameart.org/content/vampire-smiley">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Vampiric Relic · <a href="https://opengameart.org/content/vampiric-relic">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Van Tux (autoportrait) · <a href="https://opengameart.org/content/van-tux-autoportrait">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-</tr>
-<tr>
-<td align="center" valign="top" width="16%"><sub>Vaporwave Grid · <a href="https://opengameart.org/content/vaporwave-grid">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>various backgrounds 640x480 · <a href="https://opengameart.org/content/various-backgrounds-640x480">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Various Containers · <a href="https://opengameart.org/content/various-containers">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Various Icons · <a href="https://opengameart.org/content/various-icons">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Various miscellaneous items · <a href="https://opengameart.org/content/various-miscellaneous-items">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Various test art · <a href="https://opengameart.org/content/various-test-art">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 </table>
 

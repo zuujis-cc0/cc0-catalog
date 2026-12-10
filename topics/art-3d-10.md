@@ -1,6 +1,6 @@
 # 3D game art
 
-Game-ready models and packs. **2,834 assets** from OpenGameArt, 653 still arriving.
+Game-ready models and packs. **2,836 assets** from OpenGameArt, 655 still arriving.
 
 [← All topics](../README.md) · Page [1](art-3d.md) · [2](art-3d-2.md) · [3](art-3d-3.md) · [4](art-3d-4.md) · [5](art-3d-5.md) · [6](art-3d-6.md) · [7](art-3d-7.md) · [8](art-3d-8.md) · [9](art-3d-9.md) · **10** · [11](art-3d-11.md) · [12](art-3d-12.md)
 
@@ -254,76 +254,76 @@ Game-ready models and packs. **2,834 assets** from OpenGameArt, 653 still arrivi
 <td align="center" valign="top" width="16%"><sub>Gun(untextured) · <a href="https://opengameart.org/content/gununtextured">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Guy rotating head · <a href="https://opengameart.org/content/guy-rotating-head">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Hats · <a href="https://opengameart.org/content/hats">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Haunted House · <a href="https://opengameart.org/content/haunted-house">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Helicopter · <a href="https://opengameart.org/content/helicopter-0">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Hesco box · <a href="https://opengameart.org/content/hesco-box">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Hexagonal Nut · <a href="https://opengameart.org/content/hexagonal-nut">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>High-poly AK-47 · <a href="https://opengameart.org/content/high-poly-ak-47">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>High-poly AK-47 · <a href="https://opengameart.org/content/high-poly-ak-47">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>High-poly church bell · <a href="https://opengameart.org/content/high-poly-church-bell">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Hippo · <a href="https://opengameart.org/content/hippo">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Horror · <a href="https://opengameart.org/content/horror">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>horse drawn carriage · <a href="https://opengameart.org/content/horse-drawn-carriage">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Hourglass · <a href="https://opengameart.org/content/hourglass-0">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>House set ( Low poly ) · <a href="https://opengameart.org/content/house-set-low-poly">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>House set ( Low poly ) · <a href="https://opengameart.org/content/house-set-low-poly">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Human Head 250 verts · <a href="https://opengameart.org/content/human-head-250-verts">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Human Heart · <a href="https://opengameart.org/content/human-heart">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Human Lungs · <a href="https://opengameart.org/content/human-lungs">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Human Token · <a href="https://opengameart.org/content/human-token">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Humanoid Low Poly Mesh (With Basic Face) · <a href="https://opengameart.org/content/humanoid-low-poly-mesh-with-basic-face">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Hydrach · <a href="https://opengameart.org/content/hydrach">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Hydrach · <a href="https://opengameart.org/content/hydrach">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>IK leg rigging tutorial · <a href="https://opengameart.org/content/ik-leg-rigging-tutorial">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Jerry the Ogre · <a href="https://opengameart.org/content/jerry-the-ogre">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Katana · <a href="https://opengameart.org/content/katana">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>KayKit: Spooktober Seasonal Pack 1.1 · <a href="https://opengameart.org/content/kaykit-spooktober-seasonal-pack-11">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>key collection · <a href="https://opengameart.org/content/key-collection">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Key Collection for Unity · <a href="https://opengameart.org/content/key-collection-for-unity">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Key Collection for Unity · <a href="https://opengameart.org/content/key-collection-for-unity">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>KINDA GOT MILK · <a href="https://opengameart.org/content/kinda-got-milk">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Kitchen Knife · <a href="https://opengameart.org/content/kitchen-knife">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Knight lying · <a href="https://opengameart.org/content/knight-lying">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Knight statue · <a href="https://opengameart.org/content/knight-statue">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Large Crystal · <a href="https://opengameart.org/content/large-crystal">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>lava golem · <a href="https://opengameart.org/content/lava-golem">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>lava golem · <a href="https://opengameart.org/content/lava-golem">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>left-handed arcade · <a href="https://opengameart.org/content/left-handed-arcade">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Little City · <a href="https://opengameart.org/content/little-city">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>little robo · <a href="https://opengameart.org/content/little-robo">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Long hairstyle for male model · <a href="https://opengameart.org/content/long-hairstyle-for-male-model">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Long sword · <a href="https://opengameart.org/content/long-sword-0">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Long Sword – Knights Trust · <a href="https://opengameart.org/content/long-sword-%E2%80%93-knights-trust">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Long Sword – Knights Trust · <a href="https://opengameart.org/content/long-sword-%E2%80%93-knights-trust">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Low Poly 3D Dice · <a href="https://opengameart.org/content/low-poly-3d-dice">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Low poly 3d Female · <a href="https://opengameart.org/content/low-poly-3d-female">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Low Poly Axe · <a href="https://opengameart.org/content/low-poly-axe-3">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Low poly barrels · <a href="https://opengameart.org/content/low-poly-barrels-0">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Low poly blocks · <a href="https://opengameart.org/content/low-poly-blocks">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Low Poly Corn · <a href="https://opengameart.org/content/low-poly-corn">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Low Poly Corn · <a href="https://opengameart.org/content/low-poly-corn">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Low Poly Fighter Pilot (rigged) · <a href="https://opengameart.org/content/low-poly-fighter-pilot-rigged">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Low Poly Fire Hydrant · <a href="https://opengameart.org/content/low-poly-fire-hydrant">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Low poly furniture · <a href="https://opengameart.org/content/low-poly-furniture">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>low poly house · <a href="https://opengameart.org/content/low-poly-house">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Low Poly House Interior · <a href="https://opengameart.org/content/low-poly-house-interior">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Low Poly House Items 1/2 · <a href="https://opengameart.org/content/low-poly-house-items-12">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Low Poly House Items 1/2 · <a href="https://opengameart.org/content/low-poly-house-items-12">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>low poly Lantern Game asset · <a href="https://opengameart.org/content/low-poly-lantern-game-asset">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Low Poly Male Base Mesh · <a href="https://opengameart.org/content/low-poly-male-base-mesh">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Low Poly Male Model · <a href="https://opengameart.org/content/low-poly-male-model">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Low Poly Modern Soldier (rigged) · <a href="https://opengameart.org/content/low-poly-modern-soldier-rigged">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Low Poly Nature Pack · <a href="https://opengameart.org/content/low-poly-nature-pack-0">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Low Poly Objects Landscape · <a href="https://opengameart.org/content/low-poly-objects-landscape">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 </table>
 

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "org": "zuujis-cc0",
  "sections": [
   {
@@ -634,7 +634,7 @@
      "slug": "art-2d",
      "title": "2D art and sprites",
      "about": "Sprites, tiles, interfaces and backgrounds",
-     "assets": 8098,
+     "assets": 8104,
      "here": 4721,
      "sources": [
       "OpenGameArt"
@@ -681,7 +681,7 @@
      "slug": "art-3d",
      "title": "3D game art",
      "about": "Game-ready models and packs",
-     "assets": 2834,
+     "assets": 2836,
      "here": 2181,
      "sources": [
       "OpenGameArt"
@@ -772,8 +772,8 @@
      "slug": "music",
      "title": "Music",
      "about": "Songs and loops",
-     "assets": 4268,
-     "here": 3753,
+     "assets": 4269,
+     "here": 3949,
      "sources": [
       "OpenGameArt"
      ],
@@ -861,7 +861,7 @@
       "opengameart-music-9"
      ],
      "page": "topics/music.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-4/main/previews/evil-awaits.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-58/main/previews/factorio-clone-music.png"
     },
     {
      "slug": "sounds",
@@ -927,6 +927,6 @@
    ]
   }
  ],
- "assets": 22914,
- "here": 18083
+ "assets": 22923,
+ "here": 18279
 }
