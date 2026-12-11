@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "org": "zuujis-cc0",
  "sections": [
   {
@@ -446,8 +446,8 @@
      "slug": "scene-town",
      "title": "Towns and industry",
      "about": "Streets, towns, industrial sites and ruins",
-     "assets": 243,
-     "here": 243,
+     "assets": 244,
+     "here": 244,
      "sources": [
       "Poly Haven"
      ],
@@ -682,7 +682,7 @@
      "title": "3D game art",
      "about": "Game-ready models and packs",
      "assets": 2836,
-     "here": 2181,
+     "here": 2276,
      "sources": [
       "OpenGameArt"
      ],
@@ -721,7 +721,7 @@
       "opengameart-quaternius-3d-art-2"
      ],
      "page": "topics/art-3d.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-3d-art-26/main/previews/fire-extinguisher.jpg"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-3d-art-4/main/previews/flathead-screwdriver.png"
     },
     {
      "slug": "game-textures",
@@ -868,7 +868,7 @@
      "title": "Sound effects",
      "about": "Effects for games",
      "assets": 905,
-     "here": 800,
+     "here": 905,
      "sources": [
       "OpenGameArt"
      ],
@@ -888,7 +888,7 @@
       "opengameart-sound-effect-9"
      ],
      "page": "topics/sounds.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-sound-effect-11/main/previews/dog-sounds.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-sound-effect-11/main/previews/doorbell-ring.png"
     },
     {
      "slug": "concept",
@@ -927,6 +927,6 @@
    ]
   }
  ],
- "assets": 22923,
- "here": 18279
+ "assets": 22924,
+ "here": 18480
 }
