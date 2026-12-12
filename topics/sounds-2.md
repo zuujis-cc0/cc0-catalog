@@ -1,6 +1,6 @@
 # Sound effects
 
-Effects for games. **905 assets** from OpenGameArt.
+Effects for games. **906 assets** from OpenGameArt, 1 still arriving.
 
 [← All topics](../README.md) · Page [1](sounds.md) · **2** · [3](sounds-3.md) · [4](sounds-4.md)
 

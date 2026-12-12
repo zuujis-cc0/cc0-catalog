@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "org": "zuujis-cc0",
  "sections": [
   {
@@ -200,7 +200,7 @@
      "title": "Ground, grass and snow",
      "about": "Soil, gravel, grass, moss, sand, snow, ice and lava",
      "assets": 411,
-     "here": 406,
+     "here": 411,
      "sources": [
       "Poly Haven",
       "ambientCG"
@@ -231,7 +231,7 @@
       "polyhaven-textures-organic"
      ],
      "page": "topics/ground.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/ambientcg-substances/main/previews/GravelSubstance002.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/polyhaven-textures-ground-and-terrain-3/main/previews/gray_rocks.webp"
     },
     {
      "slug": "metal",
@@ -634,7 +634,7 @@
      "slug": "art-2d",
      "title": "2D art and sprites",
      "about": "Sprites, tiles, interfaces and backgrounds",
-     "assets": 8104,
+     "assets": 8105,
      "here": 4721,
      "sources": [
       "OpenGameArt"
@@ -773,7 +773,7 @@
      "title": "Music",
      "about": "Songs and loops",
      "assets": 4269,
-     "here": 3949,
+     "here": 4011,
      "sources": [
       "OpenGameArt"
      ],
@@ -861,13 +861,13 @@
       "opengameart-music-9"
      ],
      "page": "topics/music.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-58/main/previews/factorio-clone-music.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-69/main/previews/fantasy-rising-moon.jpg"
     },
     {
      "slug": "sounds",
      "title": "Sound effects",
      "about": "Effects for games",
-     "assets": 905,
+     "assets": 906,
      "here": 905,
      "sources": [
       "OpenGameArt"
@@ -895,7 +895,7 @@
      "title": "Concept art",
      "about": "Sketches and concept pieces",
      "assets": 268,
-     "here": 186,
+     "here": 268,
      "sources": [
       "OpenGameArt"
      ],
@@ -927,6 +927,6 @@
    ]
   }
  ],
- "assets": 22924,
- "here": 18480
+ "assets": 22926,
+ "here": 18629
 }

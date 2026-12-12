@@ -1,6 +1,6 @@
 # Ground, grass and snow
 
-Soil, gravel, grass, moss, sand, snow, ice and lava. **411 assets** from Poly Haven, ambientCG, 5 still arriving.
+Soil, gravel, grass, moss, sand, snow, ice and lava. **411 assets** from Poly Haven, ambientCG.
 
 [← All topics](../README.md) · Page **1** · [2](ground-2.md)
 
