@@ -1,6 +1,6 @@
 # Sound effects
 
-Effects for games. **906 assets** from OpenGameArt, 1 still arriving.
+Effects for games. **907 assets** from OpenGameArt, 2 still arriving.
 
 [← All topics](../README.md) · Page [1](sounds.md) · [2](sounds-2.md) · [3](sounds-3.md) · **4**
 
@@ -252,6 +252,9 @@ Effects for games. **906 assets** from OpenGameArt, 1 still arriving.
 <td align="center" valign="top" width="16%"><a href="https://github.com/zuujis-cc0/opengameart-sound-effect-3/tree/main/zomby-sfx-pack"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-sound-effect-3/main/previews/zomby-sfx-pack.png" width="120" alt="Zomby sfx pack"></a><br><sub><a href="https://github.com/zuujis-cc0/opengameart-sound-effect-3/tree/main/zomby-sfx-pack">Zomby sfx pack</a> · <a href="https://opengameart.org/content/zomby-sfx-pack">OpenGameArt</a></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://github.com/zuujis-cc0/opengameart-sound-effect-10/tree/main/zx-spectrum-beeper-sound-effects"><img src="https://raw.githubusercontent.com/zuujis-cc0/opengameart-sound-effect-10/main/previews/zx-spectrum-beeper-sound-effects.png" width="120" alt="ZX Spectrum beeper sound effects"></a><br><sub><a href="https://github.com/zuujis-cc0/opengameart-sound-effect-10/tree/main/zx-spectrum-beeper-sound-effects">ZX Spectrum beeper sound effects</a> · <a href="https://opengameart.org/content/zx-spectrum-beeper-sound-effects">OpenGameArt</a></sub></td>
 <td align="center" valign="top" width="16%"><sub>Ambience Outdoors City · <a href="https://opengameart.org/content/ambience-outdoors-city">OpenGameArt</a><br><i>arriving soon</i></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="16%"><sub>Sound Effect Large Fan Loop · <a href="https://opengameart.org/content/sound-effect-large-fan-loop">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 </table>
 

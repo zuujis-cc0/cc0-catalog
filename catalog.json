@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "org": "zuujis-cc0",
  "sections": [
   {
@@ -634,7 +634,7 @@
      "slug": "art-2d",
      "title": "2D art and sprites",
      "about": "Sprites, tiles, interfaces and backgrounds",
-     "assets": 8105,
+     "assets": 8107,
      "here": 4721,
      "sources": [
       "OpenGameArt"
@@ -681,8 +681,8 @@
      "slug": "art-3d",
      "title": "3D game art",
      "about": "Game-ready models and packs",
-     "assets": 2836,
-     "here": 2276,
+     "assets": 2837,
+     "here": 2455,
      "sources": [
       "OpenGameArt"
      ],
@@ -721,7 +721,7 @@
       "opengameart-quaternius-3d-art-2"
      ],
      "page": "topics/art-3d.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-3d-art-4/main/previews/flathead-screwdriver.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-3d-art-14/main/previews/free-remastered-free-mid-poly-meadows.png"
     },
     {
      "slug": "game-textures",
@@ -867,7 +867,7 @@
      "slug": "sounds",
      "title": "Sound effects",
      "about": "Effects for games",
-     "assets": 906,
+     "assets": 907,
      "here": 905,
      "sources": [
       "OpenGameArt"
@@ -927,6 +927,6 @@
    ]
   }
  ],
- "assets": 22926,
- "here": 18629
+ "assets": 22930,
+ "here": 18808
 }
