@@ -1,6 +1,6 @@
 # Ground, grass and snow
 
-Soil, gravel, grass, moss, sand, snow, ice and lava. **411 assets** from Poly Haven, ambientCG.
+Soil, gravel, grass, moss, sand, snow, ice and lava. **412 assets** from Poly Haven, ambientCG.
 
 [← All topics](../README.md) · Page **1** · [2](ground-2.md)
 
@@ -30,7 +30,7 @@ Soil, gravel, grass, moss, sand, snow, ice and lava. **411 assets** from Poly Ha
 | [polyhaven-textures-ground-and-terrain-2](https://github.com/zuujis-cc0/polyhaven-textures-ground-and-terrain-2) | 31 |
 | [polyhaven-textures-ground-and-terrain-3](https://github.com/zuujis-cc0/polyhaven-textures-ground-and-terrain-3) | 30 |
 | [polyhaven-textures-ground-and-terrain-4](https://github.com/zuujis-cc0/polyhaven-textures-ground-and-terrain-4) | 30 |
-| [polyhaven-textures-ground-and-terrain-5](https://github.com/zuujis-cc0/polyhaven-textures-ground-and-terrain-5) | 22 |
+| [polyhaven-textures-ground-and-terrain-5](https://github.com/zuujis-cc0/polyhaven-textures-ground-and-terrain-5) | 23 |
 | [polyhaven-textures-organic](https://github.com/zuujis-cc0/polyhaven-textures-organic) | 6 |
 
 </details>

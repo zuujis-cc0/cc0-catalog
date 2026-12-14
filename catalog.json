@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "org": "zuujis-cc0",
  "sections": [
   {
@@ -199,8 +199,8 @@
      "slug": "ground",
      "title": "Ground, grass and snow",
      "about": "Soil, gravel, grass, moss, sand, snow, ice and lava",
-     "assets": 411,
-     "here": 411,
+     "assets": 412,
+     "here": 412,
      "sources": [
       "Poly Haven",
       "ambientCG"
@@ -635,7 +635,7 @@
      "title": "2D art and sprites",
      "about": "Sprites, tiles, interfaces and backgrounds",
      "assets": 8107,
-     "here": 4721,
+     "here": 4867,
      "sources": [
       "OpenGameArt"
      ],
@@ -675,14 +675,14 @@
       "opengameart-kenney-2d-art"
      ],
      "page": "topics/art-2d.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-26/main/previews/dungeon-tile-set.png"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-26/main/previews/elliot-rpg.png"
     },
     {
      "slug": "art-3d",
      "title": "3D game art",
      "about": "Game-ready models and packs",
      "assets": 2837,
-     "here": 2455,
+     "here": 2456,
      "sources": [
       "OpenGameArt"
      ],
@@ -728,7 +728,7 @@
      "title": "Game textures",
      "about": "Textures made for games",
      "assets": 1138,
-     "here": 1044,
+     "here": 1062,
      "sources": [
       "OpenGameArt"
      ],
@@ -766,13 +766,13 @@
       "opengameart-texture-9"
      ],
      "page": "topics/game-textures.md",
-     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-texture-30/main/previews/golgotha-effects-textures-lilfire1jpg.jpg"
+     "picture": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-texture-30/main/previews/golgotha-effects-textures-flareredjpg.jpg"
     },
     {
      "slug": "music",
      "title": "Music",
      "about": "Songs and loops",
-     "assets": 4269,
+     "assets": 4271,
      "here": 4011,
      "sources": [
       "OpenGameArt"
@@ -927,6 +927,6 @@
    ]
   }
  ],
- "assets": 22930,
- "here": 18808
+ "assets": 22933,
+ "here": 18974
 }

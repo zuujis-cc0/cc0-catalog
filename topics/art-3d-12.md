@@ -1,97 +1,97 @@
 # 3D game art
 
-Game-ready models and packs. **2,837 assets** from OpenGameArt, 382 still arriving.
+Game-ready models and packs. **2,837 assets** from OpenGameArt, 381 still arriving.
 
 [← All topics](../README.md) · Page [1](art-3d.md) · [2](art-3d-2.md) · [3](art-3d-3.md) · [4](art-3d-4.md) · [5](art-3d-5.md) · [6](art-3d-6.md) · [7](art-3d-7.md) · [8](art-3d-8.md) · [9](art-3d-9.md) · [10](art-3d-10.md) · [11](art-3d-11.md) · **12**
 
 <table>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Low-poly human male · <a href="https://opengameart.org/content/low-poly-human-male">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Low-poly human male + Simple IK Rig · <a href="https://opengameart.org/content/low-poly-human-male-simple-ik-rig">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Low-poly pixel art Spaceship · <a href="https://opengameart.org/content/low-poly-pixel-art-spaceship">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Low-poly porcelain terrain dioramas (6 tiles) · <a href="https://opengameart.org/content/low-poly-porcelain-terrain-dioramas-6-tiles">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Low-poly Shark · <a href="https://opengameart.org/content/low-poly-shark">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Low-poly Stairs · <a href="https://opengameart.org/content/low-poly-stairs">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Low-poly Wilderness · <a href="https://opengameart.org/content/low-poly-wilderness">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Low-poly Wilderness · <a href="https://opengameart.org/content/low-poly-wilderness">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Low-spec Air/Space Fighter · <a href="https://opengameart.org/content/low-spec-airspace-fighter">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Low-spec Reticulans · <a href="https://opengameart.org/content/low-spec-reticulans">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Lowpoly Blade Runner case · <a href="https://opengameart.org/content/lowpoly-blade-runner-case">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Lowpoly Tree · <a href="https://opengameart.org/content/lowpoly-tree">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Mage Tower · <a href="https://opengameart.org/content/mage-tower">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Magnet · <a href="https://opengameart.org/content/magnet">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Magnet · <a href="https://opengameart.org/content/magnet">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Magnetic Bomb Pack · <a href="https://opengameart.org/content/magnetic-bomb-pack">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Mammuth (Low poly) · <a href="https://opengameart.org/content/mammuth-low-poly">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Mars rocket · <a href="https://opengameart.org/content/mars-rocket">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Medieval tower · <a href="https://opengameart.org/content/medieval-tower">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Medpack · <a href="https://opengameart.org/content/medpack">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Merchant tent v2 · <a href="https://opengameart.org/content/merchant-tent-v2">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Merchant tent v2 · <a href="https://opengameart.org/content/merchant-tent-v2">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Merchant tent v3 · <a href="https://opengameart.org/content/merchant-tent-v3">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Metal Barrels Pack · <a href="https://opengameart.org/content/metal-barrels-pack">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Mid poly human · <a href="https://opengameart.org/content/mid-poly-human">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Mix table · <a href="https://opengameart.org/content/mix-table">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Mix table · <a href="https://opengameart.org/content/mix-table-0">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Modular building asset · <a href="https://opengameart.org/content/modular-building-asset-0">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Modular building asset · <a href="https://opengameart.org/content/modular-building-asset-0">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Money · <a href="https://opengameart.org/content/money">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>monster [Constest] [Not super good, but not very bad either] · <a href="https://opengameart.org/content/monster-constest-not-super-good-not-very-bad-either">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Mouse basemesh · <a href="https://opengameart.org/content/mouse-basemesh">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Multi stylized grass · <a href="https://opengameart.org/content/multi-stylized-grass">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Nature eating an old factory · <a href="https://opengameart.org/content/nature-eating-an-old-factory">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Ogre 3D relief · <a href="https://opengameart.org/content/ogre-3d-relief">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Ogre 3D relief · <a href="https://opengameart.org/content/ogre-3d-relief">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Old City Couple · <a href="https://opengameart.org/content/old-city-couple">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Old Style Keg · <a href="https://opengameart.org/content/old-style-keg">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>old windmill · <a href="https://opengameart.org/content/old-windmill">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Old Wrench pack · <a href="https://opengameart.org/content/old-wrench-pack">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>open can (junk) · <a href="https://opengameart.org/content/open-can-junk">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Padlock · <a href="https://opengameart.org/content/padlock">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Padlock · <a href="https://opengameart.org/content/padlock">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Pallet · <a href="https://opengameart.org/content/pallet">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Palm tree v2 · <a href="https://opengameart.org/content/palm-tree-v2">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Palm tree v2 low poly edition · <a href="https://opengameart.org/content/palm-tree-v2-low-poly-edition">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Paper Airplane · <a href="https://opengameart.org/content/paper-airplane">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Pato · <a href="https://opengameart.org/content/pato">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Patão · <a href="https://opengameart.org/content/pat%C3%A3o">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Patão · <a href="https://opengameart.org/content/pat%C3%A3o">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Pen and Pencil · <a href="https://opengameart.org/content/pen-and-pencil">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Penny ( Supertuxkart character ) · <a href="https://opengameart.org/content/penny-supertuxkart-character">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Pile of coins w/ procedural node material (Blender 2.5) · <a href="https://opengameart.org/content/pile-coins-w-procedural-node-material-blender-25">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Pinguin (low poly) · <a href="https://opengameart.org/content/pinguin-low-poly">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Pixispider · <a href="https://opengameart.org/content/pixispider">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Pizza (low poly) · <a href="https://opengameart.org/content/pizza-low-poly">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Pizza (low poly) · <a href="https://opengameart.org/content/pizza-low-poly">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>PK-icicles · <a href="https://opengameart.org/content/pk-icicles">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Plants · <a href="https://opengameart.org/content/plants">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Plastic Barrel Pack · <a href="https://opengameart.org/content/plastic-barrel-pack">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Plastic Bomb Pack · <a href="https://opengameart.org/content/plastic-bomb-pack">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Playerhands · <a href="https://opengameart.org/content/playerhands">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Ponytail hair style for female model · <a href="https://opengameart.org/content/ponytail-hair-style-for-female-model">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Ponytail hair style for female model · <a href="https://opengameart.org/content/ponytail-hair-style-for-female-model">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Pool Table ( Low poly) · <a href="https://opengameart.org/content/pool-table-low-poly">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Porco · <a href="https://opengameart.org/content/porco">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Porco_Assync · <a href="https://opengameart.org/content/porcoassync">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Propellor · <a href="https://opengameart.org/content/propellor">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Realistic potion flasks for RPG · <a href="https://opengameart.org/content/realistic-potion-flasks-for-rpg">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Realistic Rocks/Boulders · <a href="https://opengameart.org/content/realistic-rocksboulders">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><sub>Realistic Rocks/Boulders · <a href="https://opengameart.org/content/realistic-rocksboulders">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Realisticly rendered dagger and dagger of venom · <a href="https://opengameart.org/content/realisticly-rendered-dagger-and-dagger-of-venom">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Realtime Rancher&#x27;s 3D Model Pack · <a href="https://opengameart.org/content/realtime-ranchers-3d-model-pack">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Red_Car · <a href="https://opengameart.org/content/redcar">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>Rigged Horse · <a href="https://opengameart.org/content/rigged-horse">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 <td align="center" valign="top" width="16%"><sub>RIng Model (3D not low poly) · <a href="https://opengameart.org/content/ring-model-3d-not-low-poly">OpenGameArt</a><br><i>arriving soon</i></sub></td>
-<td align="center" valign="top" width="16%"><sub>Road Block Kit · <a href="https://opengameart.org/content/road-block-kit">OpenGameArt</a><br><i>arriving soon</i></sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="16%"><sub>Rocks · <a href="https://opengameart.org/content/rocks-0">OpenGameArt</a><br><i>arriving soon</i></sub></td>
